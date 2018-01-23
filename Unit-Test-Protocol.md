@@ -15,6 +15,8 @@ We want tests to cover:
 
 Once you've implemented a passing test in your branch, make a PR to Keith and Becky. (You can a "assign" it to them in your pull request on github).
 
+![Workflow ](https://github.com/clulab/eidos/blob/passing-tests/src/test/scala/org/clulab/wm/testprotocol.jpg)
+
 **What to do about overlap?**
 
 If someone has fixed something that you have also fixed, you will have to resolve the conflict. 
