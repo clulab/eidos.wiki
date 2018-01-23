@@ -34,7 +34,7 @@ Usually you will not need to make an issue. If there is a more serious issue, ta
 * Each Unit Test is a triple. 
 * See [here](https://github.com/clulab/eidos/blob/00141dc0a1a199c5f17830a122d8a497905e50c7/src/test/scala/org/clulab/wm/TestCagP1.scala) for an example!
 
-```
+```scala
 package org.clulab.wm
 
 import CAG._
