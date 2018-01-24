@@ -32,43 +32,42 @@ Usually you will not need to make an issue. If there is a more serious issue, ta
 ### Example of writing a unit test:
 
 * Each Unit Test is a triple. 
-* See [here](https://github.com/clulab/eidos/blob/00141dc0a1a199c5f17830a122d8a497905e50c7/src/test/scala/org/clulab/wm/TestCagP1.scala) for an example!
+* See [here](https://github.com/clulab/eidos/blob/master/src/test/scala/org/clulab/wm/TestCagP1.scala) for an example!
 
-```scala
-package org.clulab.wm
+```package org.clulab.wm
 
 import CAG._
 import TestUtils._
 
-import org.clulab.odin.Attachment
-import org.clulab.odin.Mention
-
-class TestCagP1 extends AgroTest {
-  val mentions = extractMentions(p1s1)
-  "p1s1" should "have correct nodes" in {
-    val poorRainfall = newNodeSpec("poor rainfall in southeastern areas", newQuantification("poor"))
-    val cerealProduction = newNodeSpec("cereal production", newQuantification("low"), newDecrease("low"))
-    
-    poorRainfall.test(mentions) shouldBe empty
-    cerealProduction.test(mentions) shouldBe empty
-  }
+class TestCagP1 extends Test {
   
-  // These are examples from the entire paragraph, just for syntax
-  "p1" should "have tests that compile" in {
+  { // S1
+    val tester = new Tester(p1s1)
+  
+    val foodInsecurityLevels = newNodeSpec("Food insecurity levels") //fixme: add extra mods
     val conflict = newNodeSpec("conflict")
     val economy = newNodeSpec("economy", newDecrease("collapsing"))
-    val foodInsecurityLevels = newNodeSpec("food insecurityLevels") // what is +alarming(extremely)?
     val cerealProduction = newNodeSpec("cereal production", newDecrease("low"))
-    val copingCapacities = newNodeSpec("coping capacities", newDecrease("exhaustion"))
     val rainfall = newNodeSpec("rainfall", newDecrease("poor"))
-    
-    // This will be OutEdge and then will also test for InEdge
-    // Alternatively, add to Node the number of expected edges in and out?
-     val conflict_foodInsecurityLevelsEdge = newEdgeSpec(conflict, foodInsecurityLevels)
-     // conflict_foodInsecurityLevelsEdge.test(mentions) shouldBe empty
-     
-     val economy_foodInsecurityLevelsEdge = newEdgeSpec(economy, foodInsecurityLevels)
-     // economy_foodInsecurityLevelsEdge.test(mentions) shouldBe empty
+    val copingCapacities = newNodeSpec("coping capacities", newDecrease("exhaustion"))
+
+    behavior of "p1s1"
+
+    failingTest should "have correct edges 1" taggedAs(Somebody) in {
+      tester.test(newEdgeSpec(conflict, Causal, foodInsecurityLevels)) should be (successful)
+    }
+    failingTest should "have correct edges 2" taggedAs(Somebody) in {
+      tester.test(newEdgeSpec(economy, Causal, foodInsecurityLevels)) should be (successful)
+    }
+    failingTest should "have correct edges 3" taggedAs(Somebody) in {
+      tester.test(newEdgeSpec(cerealProduction, Causal, foodInsecurityLevels)) should be (successful)
+    }
+    failingTest should "have correct edges 4" taggedAs(Somebody) in {
+      tester.test(newEdgeSpec(rainfall, Causal, foodInsecurityLevels)) should be (successful)
+    }
+    failingTest should "have correct edges 5" taggedAs(Somebody) in {
+      tester.test(newEdgeSpec(copingCapacities, Causal, foodInsecurityLevels)) should be (successful)
+    }
   }
 }
 
