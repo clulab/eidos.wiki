@@ -2,7 +2,7 @@
 
 We want tests to cover:
 
-- MITRE & GAGS
+- MITRE & CAGS
 - RAPs
 - At least 1 unit test per rule
 
