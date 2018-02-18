@@ -27,4 +27,13 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||source|{@id(Word)}|It has a source ID referring to a Word,|
 ||destination|{@id(Word)}|a destination ID referring to a Word,|
 ||relation|string|and a relation.|
+|Entity|@type|"Entity"|An entity is typed|
+||@id|IRI|and provided an ID.|
+||labels|[string]|It has a list of labels,|
+||text|[string]|a text,|
+||rule|[string]|a rule,|
+||provenance|[Provenance]|a provenance,|
+||state|[State]|and a set of states.|
+
+
 
