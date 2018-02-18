@@ -14,3 +14,12 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||text|string|It has a text,|
 ||words|[Word]|a list of words,|
 ||dependencies|[Dependency]|and a list of dependencies|
+|Word|@type|"Word"|A word is typed|
+||@id|IRI|and provided an ID.|
+||text|string|It has a text,|
+||tag|string|a tag from the ? tag set,|
+||entity|string|an entity type,|
+||startOffset|integer|an inclusive, 0-based index of the first letter of the word in the text,|
+||endOffset|integer|an exclusive, 0-based index of the last letter of the word,|
+||lemma|string|a lemma,|
+||chunk|string|and a chunk.|
