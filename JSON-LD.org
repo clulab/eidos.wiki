@@ -23,3 +23,8 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||endOffset|integer|an exclusive, 0-based index of the last letter of the word,|
 ||lemma|string|a lemma,|
 ||chunk|string|and a chunk.|
+|Dependency|@type|"Dependency"|A dependency is typed.|
+||source|{@id(Word)}|It has a source ID referring to a Word,|
+||destination|{@id(Word)}|a destination ID referring to a Word,|
+||relation|string|and a relation.|
+
