@@ -4,7 +4,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 |+|+|+|+|
 |Corpus|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
-||extractions|[Entity or DirectedRelation or UndirectionRelation]|and a set of mixed extracted entities and relations.|
+||extractions|[Entity, DirectedRelation, or UndirectionRelation]|and a set of mixed extracted entities and relations.|
 |Document|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
@@ -41,8 +41,8 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||rule|string|a rule,|
 ||provenance|[Provenance]|a set of provenance values,|
 ||trigger|Trigger|a trigger,|
-||sources|[{@id(Entity, DirectedRelation, UndirectedRelation)}]|a set of IDs to other source extractions,|
-||destinations|[{@id(Entity, DirectedRelation, UndirectedRelation)}]|and a set of IDs to other destination extractions.|
+||sources|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|a set of IDs to other source extractions,|
+||destinations|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to other destination extractions.|
 |UndirectedRelation|@type|"UndirectedRelation"|An undirected relation is typed|
 ||@id|IRI|and provided an ID.|
 ||labels|[string]|It has a list of labels,|
@@ -50,7 +50,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||rule|string|a rule,|
 ||provenance|[Provenance]|a set of provenance values,|
 ||trigger|[Trigger]|a trigger,|
-||arguments|[{@id(Entity, DirectedRelation, UndirectedRelation)}]|and a set of IDs to argument extractions.|
+||arguments|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to argument extractions.|
 |Provenance|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
