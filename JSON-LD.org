@@ -2,13 +2,13 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
  
 |Name|Property|Type|Description|
 |+|+|+|+|
-|Corpus|@type|"Corpus"|A corpus is typed|
-||documents|[Document]|and has a list of documents.|
+|Corpus|@type|"Corpus"|A corpus is typed.|
+||documents|[Document]|It has a list of documents|
+||extractions|[Entity or DirectedRelation or UndirectionRelation]|and a set of mixed extracted entities and relations.|
 |Document|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
 ||sentences|[Sentence]|a list of sentences,|
-||extractions|[Entity or DirectedRelation or UndirectionRelation]|and a set of mixed extracted entities and relations.|
 |Sentence|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
