@@ -13,7 +13,7 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
 ||words|[Word]|a list of words,|
-||dependencies|[Dependency]|and a list of dependencies|
+||dependencies|[Dependency]|and a set of dependencies|
 |Word|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
@@ -32,10 +32,25 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
-||provenance|[Provenance]|a list of provenance values,|
+||provenance|[Provenance]|a set of provenance values,|
 ||state|[State]|and a set of states.|
-|DirectedRelation||||
-|UndirectedRelation||||
+|DirectedRelation|@type|"DirectedRelation"|A directed relation is typed|
+||@id|IRI|and provided an ID.|
+||labels|[string]|It has a list of labels,|
+||text|string|a text,|
+||rule|string|a rule,|
+||provenance|[Provenance]|a set of provenance values,|
+||trigger|Trigger|a trigger,|
+||sources|[{@id(Entity, DirectedRelation, UndirectedRelation)}]|a set of IDs to other source extractions,|
+||destinations|[{@id(Entity, DirectedRelation, UndirectedRelation)}]|and a set of IDs to other destination extractions.|
+|UndirectedRelation|@type|"UndirectedRelation"|An undirected relation is typed|
+||@id|IRI|and provided an ID.|
+||labels|[string]|It has a list of labels,|
+||text|string|a text,|
+||rule|string|a rule,|
+||provenance|[Provenance]|a set of provenance values,|
+||trigger|[Trigger]|a trigger,|
+||arguments|[{@id(Entity, DirectedRelation, UndirectedRelation)}]|and a set of arguments to other extractions.|
 |Provenance|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
@@ -45,10 +60,12 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||end|integer|and an inclusive, 1-based index of the last word.|
 |State|@type|"State"|A state is typed.|
 ||type|string|It has an Eidos type such as INC, DEC, or QUANT,|
-||provenance|[Provenance]|a list of provenance values,|
-||modifiers|[Modifier]|and a list of modifier.|
+||provenance|[Provenance]|a set of provenance values,|
+||modifiers|[Modifier]|and a set of modifiers.|
 |Modifier||||
-|Trigger|
+|Trigger|@type|"Trigger"|A trigger is typed.|
+||text|string|It has a text|
+||provenance|[Provenance]|and a set of provenance values.|
 
 
 
