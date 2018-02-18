@@ -1,4 +1,4 @@
-The JSON-LD output format for Eidos is documented in the table below and an example follows that.
+The JSON-LD output format for Eidos is documented in the table below.  An example follows which illustrates some of the notation used.
  
 |Name|Property|Type|Description|
 |+|+|+|+|
@@ -71,5 +71,21 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||text|string|It has a text|
 ||provenance|[Provenance]|and a set of provenance values.|
 
+This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
 
-
+#+BEGIN_EXAMPLE
+{
+  "@context" : {
+  },
+  "@type" : "Corpus",
+  "documents" : [ {
+    "document" : [
+      "sentences" : [ {
+      },
+      {
+      } ],
+      "extractions": [
+      ]
+  ] }
+}
+#+END_EXAMPLE
