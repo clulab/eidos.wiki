@@ -32,8 +32,23 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
-||provenance|[Provenance]|a provenance,|
+||provenance|[Provenance]|a list of provenance values,|
 ||state|[State]|and a set of states.|
+|DirectedRelation||||
+|UndirectedRelation||||
+|Provenance|@type|"Provenance"|A "provenance" is typed.|
+||document|{@id(Document)}|It has a document ID referring to a Document,|
+||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
+||positions|[Interval]|and an interval value.|
+|Interval|@type|"Interval"|An interval is typed.|
+||start|integer|It has an inclusive, 1-based index of the first word of the interval in the sentence|
+||end|integer|and an inclusive, 1-based index of the last word.|
+|State|@type|"State"|A state is typed.|
+||type|string|It has an Eidos type such as INC, DEC, or QUANT,|
+||provenance|[Provenance]|a list of provenance values,|
+||modifiers|[Modifier]|and a list of modifier.|
+|Modifier||||
+|Trigger|
 
 
 
