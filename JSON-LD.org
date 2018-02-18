@@ -1,6 +1,5 @@
-The JSON-LD output format for Eidos will be documented here shortly.  In the meantime, this page is holding down the URL which will be used in that very output.
+The JSON-LD output format for Eidos is documented in the table below and an example follows that.
  
-
 |Name|Property|Type|Description|
 |+|+|+|+|
 |Corpus|@type|"Corpus"|A corpus is typed|
