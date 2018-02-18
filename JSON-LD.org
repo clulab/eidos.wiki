@@ -13,7 +13,7 @@ The JSON-LD output format for Eidos is documented in the table below and an exam
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
 ||words|[Word]|a list of words,|
-||dependencies|[Dependency]|and a set of dependencies|
+||dependencies|[Dependency]|and a set of universal enhanced dependencies|
 |Word|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
