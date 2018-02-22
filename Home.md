@@ -1,1 +1,1 @@
-Welcome to the eidos wiki!
+Welcome to the Eidos wiki!
