@@ -176,6 +176,16 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "labels" : [ "NounPhrase", "Entity" ],
     "text" : "world",
     "rule" : "simple-np",
+    "canonicalName" : "world",
+    "grounding" : [ {
+      "@type" : "Grounding",
+      "ontologyConcept" : "/entities/human/livelihood",
+      "value" : 0.47524851930210044
+    }, {
+      "@type" : "Grounding",
+      "ontologyConcept" : ""/entities/human/financial/economic/economy",
+      "value" : 0.4713680118187502
+    } ],
     "provenance" : [ {
       "@type" : "Provenance",
       "document" : {
@@ -208,6 +218,7 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "labels" : [ "Causal", "DirectedRelation", "EntityLinker", "Event" ],
     "text" : "Hello",
     "rule" : "dueToSyntax1-Causal",
+    "canonicalName" : "hello",
     "provenance" : [ {
       "@type" : "Provenance",
       "document" : {
@@ -252,6 +263,7 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "labels" : [ "SameAs", "UndirectedRelation", "EntityLinker", "Event" ],
     "text" : "world",
     "rule" : "dueToSyntax1-Causal",
+    "canonicalName" : "world",
     "provenance" : [ {
       "@type" : "Provenance",
       "document" : {
