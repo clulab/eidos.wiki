@@ -183,7 +183,7 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       "value" : 0.47524851930210044
     }, {
       "@type" : "Grounding",
-      "ontologyConcept" : ""/entities/human/financial/economic/economy",
+      "ontologyConcept" : "/entities/human/financial/economic/economy",
       "value" : 0.4713680118187502
     } ],
     "provenance" : [ {
