@@ -92,4 +92,4 @@ Look at the BRAT visualization to see what entities are captured, what dependenc
 
 **AND/OR**
 
-Using the `RAPShell` will help you see what is and isn't being captured by the grammar. You can run this by running `sbt run` in the `eidos` home dir, and selecting the `RAPShell` option. (TODO: don't call it "RAPShell" anymore, in addition to getting rid of any instances of "agro").  
+Using the `EidosShell` will help you see what is and isn't being captured by the grammar. You can run this by running `sbt run` in the `eidos` home dir, and selecting the `EidosShell` option.
