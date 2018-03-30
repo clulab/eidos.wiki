@@ -84,22 +84,19 @@ This example shows valid JSON-LD syntax and links between elements, even though 
 ```JSONLD
 {
   "@context" : {
-    "@context" : {
-      "@base" : "https://github.com/clulab/eidos/wiki/JSON-LD"
-    },
-    "Corpus" : "#Corpus",
-    "Dependency" : "#Dependency",
-    "DirectedRelation" : "#DirectedRelation",
-    "Document" : "#Document",
-    "Entity" : "#Entity",
-    "Interval" : "#Interval",
-    "Modifier" : "#Modifier",
-    "Provenance" : "#Provenance",
-    "Sentence" : "#Sentence",
-    "State" : "#State",
-    "Trigger" : "#Trigger",
-    "UndirectedRelation" : "#UndirectedRelation",
-    "Word" : "#Word"
+    "Corpus" : "https://github.com/clulab/eidos/wiki/JSON-LD#Corpus",
+    "Dependency" : "https://github.com/clulab/eidos/wiki/JSON-LD#Dependency",
+    "DirectedRelation" : "https://github.com/clulab/eidos/wiki/JSON-LD#DirectedRelation",
+    "Document" : "https://github.com/clulab/eidos/wiki/JSON-LD#Document",
+    "Entity" : "https://github.com/clulab/eidos/wiki/JSON-LD#Entity",
+    "Interval" : "https://github.com/clulab/eidos/wiki/JSON-LD#Interval",
+    "Modifier" : "https://github.com/clulab/eidos/wiki/JSON-LD#Modifier",
+    "Provenance" : "https://github.com/clulab/eidos/wiki/JSON-LD#Provenance",
+    "Sentence" : "https://github.com/clulab/eidos/wiki/JSON-LD#Sentence",
+    "State" : "https://github.com/clulab/eidos/wiki/JSON-LD#State",
+    "Trigger" : "https://github.com/clulab/eidos/wiki/JSON-LD#Trigger",
+    "UndirectedRelation" : "https://github.com/clulab/eidos/wiki/JSON-LD#UndirectedRelation",
+    "Word" : "https://github.com/clulab/eidos/wiki/JSON-LD#Word"
   },
   "@type" : "Corpus",
   "documents" : [ {
