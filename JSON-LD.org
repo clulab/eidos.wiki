@@ -81,10 +81,12 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 
 This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
 
-#+BEGIN_EXAMPLE
+```JSONLD
 {
   "@context" : {
-    "@base" : "https://github.com/clulab/eidos/wiki/JSON-LD",
+    "@context" : {
+      "@base" : "https://github.com/clulab/eidos/wiki/JSON-LD"
+    },
     "Corpus" : "#Corpus",
     "Dependency" : "#Dependency",
     "DirectedRelation" : "#DirectedRelation",
@@ -303,4 +305,4 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     } ]
   } ]
 }
-#+END_EXAMPLE
+```
