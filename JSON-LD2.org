@@ -36,7 +36,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
 ||state|[State]|and a set of states.|
-|DirectedRelation|@type|"DirectedRelation"|A directed relation is typed|
+|Relation|@type|"Relation"|A relation is typed|
 ||@id|IRI|and provided an ID.|
 ||labels|[string]|It has a list of labels,|
 ||text|string|a text,|
@@ -45,17 +45,8 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
 ||trigger|Trigger|a trigger,|
-||sources|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|a set of IDs to other source extractions,|
-||destinations|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to other destination extractions.|
-|UndirectedRelation|@type|"UndirectedRelation"|An undirected relation is typed|
-||@id|IRI|and provided an ID.|
-||labels|[string]|It has a list of labels,|
-||text|string|a text,|
-||rule|string|a rule,|
-||canonicalName|string|a canonical name,|
-||grounding|[Grounding]|a list of groundings,|
-||provenance|[Provenance]|a set of provenance values,|
-||arguments|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to argument extractions.|
+||type|string|a description of type from the list below,|
+||arguments|[Argument]|and a list of arguments.|
 |Grounding|@type|"Grounding|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
@@ -80,6 +71,21 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 |Trigger|@type|"Trigger"|A trigger is typed.|
 ||text|string|It has a text|
 ||provenance|[Provenance]|and a set of provenance values.|
+|Argument|@type|"Argument"|An argument is typed.|
+||type|string|It has a description of type from the table below,|
+||value|{@id(Entity or Relation)}|and an ID referring to the entity or relation.|
+
+
+|Relation type|Argument type|Notes|
+|+|+|+|
+|"causation"||This is a directed relation.|
+||"cause"|This source may appear multiple times.|
+||"effect"|This destination may appear multiple times.|
+|"correlation"||This is an undirected relation.|
+||"argument"|The argument must appear multiple times.|
+|[general]||Additional, optional arguments may appear beside required arguments.|
+||"time"|This is a temporal description of the relation.|
+||"place"|This is a spatial description of the relation.|
 
 This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
 
