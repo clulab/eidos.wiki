@@ -1,4 +1,4 @@
-The JSON-LD output format for Eidos is documented in the table below.  An example follows which illustrates some of the notation used.
+The revised JSON-LD output format for Eidos is documented in the two tables below.  An example follows which illustrates some of the notation used, which for the most part simply mimics JSON.
  
 |Name|Property|Type|Description|
 |+|+|+|+|
@@ -92,18 +92,18 @@ This example shows valid JSON-LD syntax and links between elements, even though 
 ```JSONLD
 {
   "@context" : {
+    "Argument" : "https://github.com/clulab/eidos/wiki/JSON-LD#Argument",
     "Corpus" : "https://github.com/clulab/eidos/wiki/JSON-LD#Corpus",
     "Dependency" : "https://github.com/clulab/eidos/wiki/JSON-LD#Dependency",
-    "DirectedRelation" : "https://github.com/clulab/eidos/wiki/JSON-LD#DirectedRelation",
     "Document" : "https://github.com/clulab/eidos/wiki/JSON-LD#Document",
     "Entity" : "https://github.com/clulab/eidos/wiki/JSON-LD#Entity",
     "Interval" : "https://github.com/clulab/eidos/wiki/JSON-LD#Interval",
     "Modifier" : "https://github.com/clulab/eidos/wiki/JSON-LD#Modifier",
     "Provenance" : "https://github.com/clulab/eidos/wiki/JSON-LD#Provenance",
+    "Relation" : "https://github.com/clulab/eidos/wiki/JSON-LD#Relation",
     "Sentence" : "https://github.com/clulab/eidos/wiki/JSON-LD#Sentence",
     "State" : "https://github.com/clulab/eidos/wiki/JSON-LD#State",
     "Trigger" : "https://github.com/clulab/eidos/wiki/JSON-LD#Trigger",
-    "UndirectedRelation" : "https://github.com/clulab/eidos/wiki/JSON-LD#UndirectedRelation",
     "Word" : "https://github.com/clulab/eidos/wiki/JSON-LD#Word"
   },
   "@type" : "Corpus",
@@ -220,8 +220,8 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       } ]
     } ]
   }, {
-    "@type" : "DirectedRelation",
-    "@id" : "_:DirectedRelation_1",
+    "@type" : "Relation",
+    "@id" : "_:Relation_1",
     "labels" : [ "Causal", "DirectedRelation", "EntityLinker", "Event" ],
     "text" : "Hello",
     "rule" : "dueToSyntax1-Causal",
@@ -258,16 +258,24 @@ This example shows valid JSON-LD syntax and links between elements, even though 
         }
       } ]
     },
-    "sources" : [ {
-      "@id" : "_:Entity_1"
-    } ],
-    "destinations" : [ {
-      "@id" : "_:UndirectedRelation_1"
+    "type" : "causation",
+    "arguments" : [ {
+      "@type" : "Argument",
+      "type" : "cause",
+      "value" : {
+        "@id" : "_:Entity_1"
+      }
+    }, {
+      "@type" : "Argument",  
+      "type" : "effect",
+      "value" : {
+        "@id" : "_:Relation_2"
+      }
     } ]
   }, {
-    "@type" : "UndirectedRelation",
-    "@id" : "_:UndirectedRelation_1",
-    "labels" : [ "SameAs", "UndirectedRelation", "EntityLinker", "Event" ],
+    "@type" : "Relation",
+    "@id" : "_:Relation_2",
+    "labels" : [ "Correlation", "UndirectedRelation", "EntityLinker", "Event" ],
     "text" : "world",
     "rule" : "dueToSyntax1-Causal",
     "canonicalName" : "world",
@@ -303,10 +311,19 @@ This example shows valid JSON-LD syntax and links between elements, even though 
         }
       } ]
     },
+    "type" : "correlation",
     "arguments" : [ {
-      "@id" : "_:Entity_1"
+      "@type" : "Argument",
+      "type" : "argument",
+      "value" : {
+        "@id" : "_:Relation_1"
+      }
     }, {
-      "@id" : "_:DirectedRelation_1"
+      "@type" : "Argument",
+      "type" : "argument",
+      "value" : {
+        "@id" : "_:Entity_1"
+      }
     } ]
   } ]
 }
