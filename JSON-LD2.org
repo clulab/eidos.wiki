@@ -1,4 +1,4 @@
-The revised JSON-LD output format for Eidos is documented in the two tables below.  An example follows which illustrates some of the notation used, which for the most part simply mimics JSON.
+The revised JSON-LD output format for Eidos is documented in the two tables below.  An example follows which illustrates some of the notation used, which just mimics JSON.
  
 |Name|Property|Type|Description|
 |+|+|+|+|
