@@ -4,7 +4,7 @@ The revised JSON-LD output format for Eidos is documented in the two tables belo
 |+|+|+|+|
 |Corpus|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
-||extractions|[Entity, DirectedRelation, or UndirectionRelation]|and a set of mixed extracted entities and relations.|
+||extractions|[Entity or Relation]|and a set of mixed extracted entities and relations.|
 |Document|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
