@@ -4,7 +4,7 @@ The revised JSON-LD output format for Eidos is documented in the two tables belo
 |+|+|+|+|
 |Corpus|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
-||extractions|[Entity or Relation]|and a set of mixed extracted entities and relations.|
+||extractions|[Entity or Event]|and a set of mixed extracted entities and events.|
 |Document|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
@@ -36,7 +36,7 @@ The revised JSON-LD output format for Eidos is documented in the two tables belo
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
 ||state|[State]|and a set of states.|
-|Relation|@type|"Relation"|A relation is typed|
+|Event|@type|"Event"|An event is typed|
 ||@id|IRI|and provided an ID.|
 ||labels|[string]|It has a list of labels,|
 ||text|string|a text,|
@@ -73,19 +73,19 @@ The revised JSON-LD output format for Eidos is documented in the two tables belo
 ||provenance|[Provenance]|and a set of provenance values.|
 |Argument|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
-||value|{@id(Entity or Relation)}|and an ID referring to the entity or relation.|
+||value|{@id(Entity or Event)}|and an ID referring to the entity or event.|
 
 
-|Relation type|Argument type|Notes|
+|Event type|Argument type|Notes|
 |+|+|+|
-|"causation"||This is a directed relation.|
+|"causation"||This is a directed event.|
 ||"cause"|This source may appear multiple times.|
 ||"effect"|This destination may appear multiple times.|
-|"correlation"||This is an undirected relation.|
+|"correlation"||This is an undirected event.|
 ||"argument"|The argument must appear multiple times.|
 |[general]||Additional, optional arguments may appear beside required arguments.|
-||"time"|This is a temporal description of the relation.|
-||"place"|This is a spatial description of the relation.|
+||"time"|This is a temporal description of the event.|
+||"place"|This is a spatial description of the event.|
 
 This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
 
@@ -97,10 +97,10 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "Dependency" : "https://github.com/clulab/eidos/wiki/JSON-LD#Dependency",
     "Document" : "https://github.com/clulab/eidos/wiki/JSON-LD#Document",
     "Entity" : "https://github.com/clulab/eidos/wiki/JSON-LD#Entity",
+    "Event" : "https://github.com/clulab/eidos/wiki/JSON-LD#Event",
     "Interval" : "https://github.com/clulab/eidos/wiki/JSON-LD#Interval",
     "Modifier" : "https://github.com/clulab/eidos/wiki/JSON-LD#Modifier",
     "Provenance" : "https://github.com/clulab/eidos/wiki/JSON-LD#Provenance",
-    "Relation" : "https://github.com/clulab/eidos/wiki/JSON-LD#Relation",
     "Sentence" : "https://github.com/clulab/eidos/wiki/JSON-LD#Sentence",
     "State" : "https://github.com/clulab/eidos/wiki/JSON-LD#State",
     "Trigger" : "https://github.com/clulab/eidos/wiki/JSON-LD#Trigger",
@@ -220,8 +220,8 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       } ]
     } ]
   }, {
-    "@type" : "Relation",
-    "@id" : "_:Relation_1",
+    "@type" : "Event",
+    "@id" : "_:Event_1",
     "labels" : [ "Causal", "DirectedRelation", "EntityLinker", "Event" ],
     "text" : "Hello",
     "rule" : "dueToSyntax1-Causal",
@@ -269,12 +269,12 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       "@type" : "Argument",  
       "type" : "effect",
       "value" : {
-        "@id" : "_:Relation_2"
+        "@id" : "_:Event_2"
       }
     } ]
   }, {
-    "@type" : "Relation",
-    "@id" : "_:Relation_2",
+    "@type" : "Event",
+    "@id" : "_:Event_2",
     "labels" : [ "Correlation", "UndirectedRelation", "EntityLinker", "Event" ],
     "text" : "world",
     "rule" : "dueToSyntax1-Causal",
@@ -316,7 +316,7 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       "@type" : "Argument",
       "type" : "argument",
       "value" : {
-        "@id" : "_:Relation_1"
+        "@id" : "_:Event_1"
       }
     }, {
       "@type" : "Argument",
