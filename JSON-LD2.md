@@ -1,13 +1,17 @@
 The revised JSON-LD output format for Eidos is documented in the two tables below.  An example follows to illustrate some of the notation, which just mimics JSON. [] indicates an array, {} indicates a map, and @id(Word) expands to something like "@id" : "_:Word_1".
- 
+
+Note: Recent changes are indicated with **bold** text.
+
 |Name|Property|Type|Description|
-|+|+|+|+|
+|---|---|---|---|
 |Corpus|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
 ||extractions|[Entity or Event]|and a set of mixed extracted entities and events.|
 |Document|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
+||**text**|string|some text,|
+||**location**|string|a human-interpretable indication of where the text was found,|
 ||sentences|[Sentence]|a list of sentences,|
 |Sentence|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
@@ -35,6 +39,8 @@ The revised JSON-LD output format for Eidos is documented in the two tables belo
 ||canonicalName|string|a canonical name,|
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
+||**type**|string|?a description of type from the list below,?|
+||**mentions**|[Mention]|a list of mentions,|
 ||state|[State]|and a set of states.|
 |Event|@type|"Event"|An event is typed|
 ||@id|IRI|and provided an ID.|
@@ -54,6 +60,9 @@ The revised JSON-LD output format for Eidos is documented in the two tables belo
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
 ||positions|[Interval]|and an interval value.|
+|**Mention**|{@type(Mention)}|A "mention" is typed.|
+||**provenance**|It has a provenace value|
+||**text**|and a text.|
 |Interval|@type|"Interval"|An interval is typed.|
 ||start|integer|It has an inclusive, 1-based index of the first word of the interval in the sentence|
 ||end|integer|and an inclusive, 1-based index of the last word.|
@@ -77,12 +86,14 @@ The revised JSON-LD output format for Eidos is documented in the two tables belo
 
 
 |Event type|Argument type|Notes|
-|+|+|+|
+|---|---|---|
 |"causation"||This is a directed event.|
 ||"cause"|This source may appear multiple times.|
 ||"effect"|This destination may appear multiple times.|
 |"correlation"||This is an undirected event.|
 ||"argument"|The argument must appear multiple times.|
+|**"unification"**||This is an undirected event.|
+||**"argument"**|The argument must appear multiple times.|
 |[general]||Additional, optional arguments may appear beside required arguments.|
 ||"time"|This is a temporal description of the event.|
 ||"place"|This is a spatial description of the event.|
