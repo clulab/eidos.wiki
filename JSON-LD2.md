@@ -1,6 +1,6 @@
 The revised JSON-LD output format for Eidos is documented in the two tables below.  An example follows to illustrate some of the notation, which just mimics JSON. [] indicates an array, {} indicates a map, and @id(Word) expands to something like "@id" : "_:Word_1".
 
-Note: Recent changes are indicated with **bold** text.
+Note: Recent changes are indicated with **bold** text.  The example further below does not yet match the tables.
 
 |Name|Property|Type|Description|
 |---|---|---|---|
@@ -53,16 +53,16 @@ Note: Recent changes are indicated with **bold** text.
 ||trigger|Trigger|a trigger,|
 ||type|string|a description of type from the list below,|
 ||arguments|[Argument]|and a list of arguments.|
-|Grounding|@type|"Grounding|A grounding is typed.|
+|Grounding|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
 |Provenance|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
 ||positions|[Interval]|and an interval value.|
-|**Mention**|{@type(Mention)}|A "mention" is typed.|
-||**provenance**|It has a provenace value|
-||**text**|and a text.|
+|**Mention**|**@type**|{@type(Mention)}|A mention is typed.|
+||**provenance**|Provenance|It has a provenace value|
+||**text**|string|and a text.|
 |Interval|@type|"Interval"|An interval is typed.|
 ||start|integer|It has an inclusive, 1-based index of the first word of the interval in the sentence|
 ||end|integer|and an inclusive, 1-based index of the last word.|
