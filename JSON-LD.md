@@ -64,8 +64,9 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||value|string|and a matching value.|
 |Provenance|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
+||**documentCharPositions**|[Interval]|an interval for characters within the document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
-||positions|[Interval]|and an interval value.|
+||positions **(sentenceWordPositions)**|[Interval]|and an interval for words within the sentence.|
 |Interval|@type|"Interval"|An interval is typed.|
 ||start|integer|It has an inclusive, 1-based index of the first word of the interval in the sentence|
 ||end|integer|and an inclusive, 1-based index of the last word.|
@@ -218,11 +219,11 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       "sentence" : {
         "@id" : "_:Sentence_1"
       },
-      "positions" : {
+      "positions" : [ {
         "@type" : "Interval",
         "start" : 3,
         "end" : 3
-      }
+      } ]
     } ],
     "states" : [ {
       "@type" : "State",
@@ -251,11 +252,11 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       "sentence" : {
         "@id" : "_:Sentence_1"
       },
-      "positions" : {
+      "positions" : [ {
         "@type" : "Interval",
         "start" : 1,
         "end" : 1
-      }
+      } ]
     } ],
     "trigger" : {
       "@type" : "Trigger",
@@ -268,11 +269,11 @@ This example shows valid JSON-LD syntax and links between elements, even though 
         "sentence" : {
           "@id" : "_:Sentence_1"
         },
-        "positions" : {
+        "positions" : [ {
           "@type" : "Interval",
           "start" :3,
           "end" : 3
-        }
+        } ]
       } ]
     },
     "sources" : [ {
@@ -296,11 +297,11 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       "sentence" : {
         "@id" : "_:Sentence_1"
       },
-      "positions" : {
+      "positions" : [ {
         "@type" : "Interval",
         "start" : 3,
         "end" : 3
-      }
+      } ]
     } ],
     "trigger" : {
       "@type" : "Trigger",
@@ -313,11 +314,11 @@ This example shows valid JSON-LD syntax and links between elements, even though 
         "sentence" : {
           "@id" : "_:Sentence_1"
         },
-        "positions" : {
+        "positions" : [ {
           "@type" : "Interval",
           "start" : 1,
           "end" : 1
-        }
+        } ]
       } ]
     },
     "arguments" : [ {
