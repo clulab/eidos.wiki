@@ -8,6 +8,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 |Document|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
+||**text**|string|some text,|
 ||sentences|[Sentence]|a list of sentences,|
 |Sentence|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
