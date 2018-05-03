@@ -94,6 +94,8 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "DirectedRelation" : "https://github.com/clulab/eidos/wiki/JSON-LD#DirectedRelation",
     "Document" : "https://github.com/clulab/eidos/wiki/JSON-LD#Document",
     "Entity" : "https://github.com/clulab/eidos/wiki/JSON-LD#Entity",
+    "Grounding" : "https://github.com/clulab/eidos/wiki/JSON-LD#Grounding",
+    "Groundings" : "https://github.com/clulab/eidos/wiki/JSON-LD#Groundings",
     "Interval" : "https://github.com/clulab/eidos/wiki/JSON-LD#Interval",
     "Modifier" : "https://github.com/clulab/eidos/wiki/JSON-LD#Modifier",
     "Provenance" : "https://github.com/clulab/eidos/wiki/JSON-LD#Provenance",
@@ -181,14 +183,32 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "text" : "world",
     "rule" : "simple-np",
     "canonicalName" : "world",
-    "grounding" : [ {
-      "@type" : "Grounding",
-      "ontologyConcept" : "/entities/human/livelihood",
-      "value" : 0.47524851930210044
+    "groundings" : [ {
+      "@type" : "Groundings",
+      "name" : "un",
+      "values" : [ {
+        "grounding" : [ {
+          "@type" : "Grounding",
+          "ontologyConcept" : "/entities/human/livelihood",
+          "value" : 0.47524851930210044
+        }, {
+          "@type" : "Grounding",
+          "ontologyConcept" : "/entities/human/economy",
+          "value" : 0.4713680118187502
+        } ]
     }, {
-      "@type" : "Grounding",
-      "ontologyConcept" : "/entities/human/financial/economic/economy",
-      "value" : 0.4713680118187502
+      "@type" : "Groundings",
+      "name" : "fao",
+      "values" : [ {
+        "grounding" : [ {
+          "@type" : "Grounding",
+          "ontologyConcept" : "/events/Urban population",
+          "value" : 0.4898354789898607
+        }, {
+          "@type" : "Grounding",
+          "ontologyConcept" : "/events/Annual growth",
+          "value" : 0.3403485379430627
+        } ]
     } ],
     "provenance" : [ {
       "@type" : "Provenance",
