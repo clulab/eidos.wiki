@@ -1,7 +1,7 @@
 The JSON-LD output format for Eidos is documented in the table below.  An example follows which illustrates some of the notation used.
  
 |Name|Property|Type|Description|
-|+|+|+|+|
+|---|---|---|---|
 |Corpus|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
 ||extractions|[Entity, DirectedRelation, or UndirectionRelation]|and a set of mixed extracted entities and relations.|
@@ -33,7 +33,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
 ||canonicalName|string|a canonical name,|
-||grounding|[Grounding]|a list of groundings,|
+||**groundings**|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
 ||state|[State]|and a set of states.|
 |DirectedRelation|@type|"DirectedRelation"|A directed relation is typed|
@@ -42,7 +42,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||text|string|a text,|
 ||rule|string|a rule,|
 ||canonicalName|string|a canonical name,|
-||grounding|[Grounding]|a list of groundings,|
+||**groundings**|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
 ||trigger|Trigger|a trigger,|
 ||sources|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|a set of IDs to other source extractions,|
@@ -53,9 +53,12 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||text|string|a text,|
 ||rule|string|a rule,|
 ||canonicalName|string|a canonical name,|
-||grounding|[Grounding]|a list of groundings,|
+||**groundings**|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
 ||arguments|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to argument extractions.|
+|**Groundings**|**@type**|"Groundings"|A groundings is typed.|
+||**name**|string|It has a name such as "un", "wdi", "fao", or "domain"|
+||**values**|[Grounding]|and a list of grounding values.|
 |Grounding|@type|"Grounding|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
