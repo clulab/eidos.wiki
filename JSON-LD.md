@@ -74,11 +74,11 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 |State|@type|"State"|A state is typed.|
 ||type|string|It has an Eidos type such as INC, DEC, or QUANT,|
 ||text|string|a text,|
-||provenance|[Provenance]|a set of provenance values, currently unused,|
+||provenance|[Provenance]|a set of provenance values, **now used,**|
 ||modifiers|[Modifier]|and a set of modifiers.|
 |Modifier|@type|"Modifier"|A modifier is typed.|
 ||text|string|It has a text,|
-||provenance|[Provenance]|a set of provenance values, currently unused,|
+||provenance|[Provenance]|a set of provenance values, **now used,**|
 ||intercept|double|an intercept,|
 ||mu|double|a mu,|
 ||sigma|double|and a sigma.|
