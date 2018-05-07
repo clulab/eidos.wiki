@@ -322,7 +322,8 @@
 }
 ```
 
-# JSON
+# JSON output
+
 ```json
 {
   "documents" : {
