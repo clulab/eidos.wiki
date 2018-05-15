@@ -58,8 +58,9 @@ Note: Recent changes are indicated with **bold** text.  The example further belo
 ||value|string|and a matching value.|
 |Provenance|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
+||**documentCharPositions**|[Interval]|an interval for characters within the document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
-||positions|[Interval]|and an interval value.|
+||**sentenceWordPositions**|[Interval]|and an interval for words within the sentence.|
 |**Mention**|**@type**|{@type(Mention)}|A mention is typed.|
 ||**provenance**|Provenance|It has a provenace value|
 ||**text**|string|and a text.|
