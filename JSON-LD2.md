@@ -80,7 +80,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 
 |**Extraction** type|Argument type|Notes|
 |---|---|---|
-|"event"||This is just something being.|
+|"entity"||This is just something being there.|
 |"causation"||This is a directed event.|
 ||"cause"|This source may appear multiple times.|
 ||"effect"|This destination may appear multiple times.|
