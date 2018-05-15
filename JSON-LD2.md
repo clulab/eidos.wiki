@@ -1,12 +1,12 @@
 The revised JSON-LD output format for Eidos is documented in the two tables below.  An example follows to illustrate some of the notation, which just mimics JSON. [] indicates an array, {} indicates a map, and @id(Word) expands to something like "@id" : "_:Word_1".
 
-Note: Recent changes are indicated with **bold** text.  The example further below does not yet match the tables.
+Note: Recent changes are indicated with **bold** text.  While many values are optional, they are written in *italics* where it is particularly important to keep that in mind.  The example further below does not yet match the tables.
 
 |Name|Property|Type|Description|
 |---|---|---|---|
 |Corpus|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
-||extractions|[Entity or Event]|and a set of mixed extracted entities and events.|
+||extractions|[**Extraction**]|and a set of mixed extractions.|
 |Document|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
@@ -31,7 +31,7 @@ Note: Recent changes are indicated with **bold** text.  The example further belo
 ||source|{@id(Word)}|It has a source ID referring to a Word,|
 ||destination|{@id(Word)}|a destination ID referring to a Word,|
 ||relation|string|and a relation.|
-|Entity|@type|"Entity"|An entity is typed|
+|Extraction|@type|"Extraction"|An extraction is typed|
 ||@id|IRI|and provided an ID.|
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
@@ -40,19 +40,11 @@ Note: Recent changes are indicated with **bold** text.  The example further belo
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
 ||**type**|string|?a description of type from the list below,?|
-||**mentions**|[Mention]|a list of mentions,|
-||state|[State]|and a set of states.|
-|Event|@type|"Event"|An event is typed|
-||@id|IRI|and provided an ID.|
-||labels|[string]|It has a list of labels,|
-||text|string|a text,|
-||rule|string|a rule,|
-||canonicalName|string|a canonical name,|
-||grounding|[Grounding]|a list of groundings,|
-||provenance|[Provenance]|a set of provenance values,|
-||trigger|Trigger|a trigger,|
+||?**mentions**?|[Mention]|a list of mentions,|
 ||type|string|a description of type from the list below,|
-||arguments|[Argument]|and a list of arguments.|
+||*trigger*|Trigger|a trigger,|
+||*state*|[State]|and a set of states.|
+||*arguments*|[Argument]|and a list of arguments.|
 |Grounding|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
@@ -86,8 +78,9 @@ Note: Recent changes are indicated with **bold** text.  The example further belo
 ||value|{@id(Entity or Event)}|and an ID referring to the entity or event.|
 
 
-|Event type|Argument type|Notes|
+|**Extraction** type|Argument type|Notes|
 |---|---|---|
+|"event"||This is just something being.|
 |"causation"||This is a directed event.|
 ||"cause"|This source may appear multiple times.|
 ||"effect"|This destination may appear multiple times.|
