@@ -91,21 +91,21 @@ This example shows valid JSON-LD syntax and links between elements, even though 
 ```JSONLD
 {
   "@context" : {
-    "Corpus" : "https://github.com/clulab/eidos/wiki/JSON-LD#Corpus",
-    "Dependency" : "https://github.com/clulab/eidos/wiki/JSON-LD#Dependency",
-    "DirectedRelation" : "https://github.com/clulab/eidos/wiki/JSON-LD#DirectedRelation",
-    "Document" : "https://github.com/clulab/eidos/wiki/JSON-LD#Document",
-    "Entity" : "https://github.com/clulab/eidos/wiki/JSON-LD#Entity",
-    "Grounding" : "https://github.com/clulab/eidos/wiki/JSON-LD#Grounding",
-    "Groundings" : "https://github.com/clulab/eidos/wiki/JSON-LD#Groundings",
-    "Interval" : "https://github.com/clulab/eidos/wiki/JSON-LD#Interval",
-    "Modifier" : "https://github.com/clulab/eidos/wiki/JSON-LD#Modifier",
-    "Provenance" : "https://github.com/clulab/eidos/wiki/JSON-LD#Provenance",
-    "Sentence" : "https://github.com/clulab/eidos/wiki/JSON-LD#Sentence",
-    "State" : "https://github.com/clulab/eidos/wiki/JSON-LD#State",
-    "Trigger" : "https://github.com/clulab/eidos/wiki/JSON-LD#Trigger",
-    "UndirectedRelation" : "https://github.com/clulab/eidos/wiki/JSON-LD#UndirectedRelation",
-    "Word" : "https://github.com/clulab/eidos/wiki/JSON-LD#Word"
+    "Corpus" : "https://w3id.org/wm/cag/Corpus",
+    "Dependency" : "https://w3id.org/wm/cag/Dependency",
+    "DirectedRelation" : "https://w3id.org/wm/cag/DirectedRelation",
+    "Document" : "https://w3id.org/wm/cag/Document",
+    "Entity" : "https://w3id.org/wm/cag/Entity",
+    "Grounding" : "https://w3id.org/wm/cag/Grounding",
+    "Groundings" : "https://w3id.org/wm/cag/Groundings",
+    "Interval" : "https://w3id.org/wm/cag/Interval",
+    "Modifier" : "https://w3id.org/wm/cag/Modifier",
+    "Provenance" : "https://w3id.org/wm/cag/Provenance",
+    "Sentence" : "https://w3id.org/wm/cag/Sentence",
+    "State" : "https://w3id.org/wm/cag/State",
+    "Trigger" : "https://w3id.org/wm/cag/Trigger",
+    "UndirectedRelation" : "https://w3id.org/wm/cag/UndirectedRelation",
+    "Word" : "https://w3id.org/wm/cag/Word"
   },
   "@type" : "Corpus",
   "documents" : [ {
