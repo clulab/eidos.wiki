@@ -97,19 +97,19 @@ This example shows valid JSON-LD syntax and links between elements, even though 
 ```JSONLD
 {
   "@context" : {
-    "Argument" : "https://github.com/clulab/eidos/wiki/JSON-LD#Argument",
-    "Corpus" : "https://github.com/clulab/eidos/wiki/JSON-LD#Corpus",
-    "Dependency" : "https://github.com/clulab/eidos/wiki/JSON-LD#Dependency",
-    "Document" : "https://github.com/clulab/eidos/wiki/JSON-LD#Document",
-    "Entity" : "https://github.com/clulab/eidos/wiki/JSON-LD#Entity",
-    "Event" : "https://github.com/clulab/eidos/wiki/JSON-LD#Event",
-    "Interval" : "https://github.com/clulab/eidos/wiki/JSON-LD#Interval",
-    "Modifier" : "https://github.com/clulab/eidos/wiki/JSON-LD#Modifier",
-    "Provenance" : "https://github.com/clulab/eidos/wiki/JSON-LD#Provenance",
-    "Sentence" : "https://github.com/clulab/eidos/wiki/JSON-LD#Sentence",
-    "State" : "https://github.com/clulab/eidos/wiki/JSON-LD#State",
-    "Trigger" : "https://github.com/clulab/eidos/wiki/JSON-LD#Trigger",
-    "Word" : "https://github.com/clulab/eidos/wiki/JSON-LD#Word"
+    "Argument" : "https://w3id.org/wm/cag/Argument",
+    "Corpus" : "https://w3id.org/wm/cag/Corpus",
+    "Dependency" : "https://w3id.org/wm/cag/Dependency",
+    "Document" : "https://w3id.org/wm/cag/Document",
+    "Entity" : "https://w3id.org/wm/cag/Entity",
+    "Event" : "https://w3id.org/wm/cag/Event",
+    "Interval" : "https://w3id.org/wm/cag/Interval",
+    "Modifier" : "https://w3id.org/wm/cag/Modifier",
+    "Provenance" : "https://w3id.org/wm/cag/Provenance",
+    "Sentence" : "https://w3id.org/wm/cag/Sentence",
+    "State" : "https://w3id.org/wm/cag/State",
+    "Trigger" : "https://w3id.org/wm/cag/Trigger",
+    "Word" : "https://w3id.org/wm/cag/Word"
   },
   "@type" : "Corpus",
   "documents" : [ {
