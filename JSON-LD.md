@@ -2,20 +2,20 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
  
 |Name|Property|Type|Description|
 |---|---|---|---|
-|Corpus|@type|"Corpus"|A corpus is typed.|
+|<a id="Corpus">Corpus</a>|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
 ||extractions|[Entity, DirectedRelation, or UndirectionRelation]|and a set of mixed extracted entities and relations.|
-|Document|@type|"Document"|A document is typed|
+|<a id="Document">Document</a>|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
 ||**text**|string|some text,|
 ||sentences|[Sentence]|a list of sentences,|
-|Sentence|@type|"Sentence"|A sentence is typed|
+|<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
 ||words|[Word]|a list of words,|
 ||dependencies|[Dependency]|and a set of universal enhanced dependencies|
-|Word|@type|"Word"|A word is typed|
+|<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
 ||tag|string|a tag from the Penn Treebank tag set,|
@@ -24,11 +24,11 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||endOffset|integer|an exclusive, 0-based index of the last letter of the word,|
 ||lemma|string|a lemma,|
 ||chunk|string|and a chunk.|
-|Dependency|@type|"Dependency"|A dependency is typed.|
+|<a id="Dependency">Dependency</a>|@type|"Dependency"|A dependency is typed.|
 ||source|{@id(Word)}|It has a source ID referring to a Word,|
 ||destination|{@id(Word)}|a destination ID referring to a Word,|
 ||relation|string|and a relation.|
-|Entity|@type|"Entity"|An entity is typed|
+|<a id="Entity">Entity</a>|@type|"Entity"|An entity is typed|
 ||@id|IRI|and provided an ID.|
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
@@ -37,7 +37,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||**groundings**|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
 ||state|[State]|and a set of states.|
-|DirectedRelation|@type|"DirectedRelation"|A directed relation is typed|
+|<a id="DirectedRelation">DirectedRelation</a>|@type|"DirectedRelation"|A directed relation is typed|
 ||@id|IRI|and provided an ID.|
 ||labels|[string]|It has a list of labels,|
 ||text|string|a text,|
@@ -48,7 +48,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||trigger|Trigger|a trigger,|
 ||sources|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|a set of IDs to other source extractions,|
 ||destinations|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to other destination extractions.|
-|UndirectedRelation|@type|"UndirectedRelation"|An undirected relation is typed|
+|<a id="UndirectedRelation">UndirectedRelation</a>|@type|"UndirectedRelation"|An undirected relation is typed|
 ||@id|IRI|and provided an ID.|
 ||labels|[string]|It has a list of labels,|
 ||text|string|a text,|
@@ -57,32 +57,32 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||**groundings**|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
 ||arguments|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to argument extractions.|
-|**Groundings**|**@type**|"Groundings"|A groundings is typed.|
+|<a id="Groundings">**Groundings**</a>|**@type**|"Groundings"|A groundings is typed.|
 ||**name**|string|It has a name such as "un", "wdi", "fao", or "domain"|
 ||**values**|[Grounding]|and a list of grounding values.|
-|Grounding|@type|"Grounding|A grounding is typed.|
+|<a id="Grounding">Grounding</a>|@type|"Grounding|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
-|Provenance|@type|"Provenance"|A "provenance" is typed.|
+|<a id="Provenance">Provenance</a>|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
 ||**documentCharPositions**|[Interval]|an interval for characters within the document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
 ||positions **(sentenceWordPositions)**|[Interval]|and an interval for words within the sentence.|
-|Interval|@type|"Interval"|An interval is typed.|
+|<a id="Interval">Interval</a>|@type|"Interval"|An interval is typed.|
 ||start|integer|It has an inclusive, 1-based index of the first word of the interval in the sentence|
 ||end|integer|and an inclusive, 1-based index of the last word.|
-|State|@type|"State"|A state is typed.|
+|<a id="State">State</a>|@type|"State"|A state is typed.|
 ||type|string|It has an Eidos type such as INC, DEC, or QUANT,|
 ||text|string|a text,|
 ||provenance|[Provenance]|a set of provenance values, **now used,**|
 ||modifiers|[Modifier]|and a set of modifiers.|
-|Modifier|@type|"Modifier"|A modifier is typed.|
+|<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
 ||text|string|It has a text,|
 ||provenance|[Provenance]|a set of provenance values, **now used,**|
 ||intercept|double|an intercept,|
 ||mu|double|a mu,|
 ||sigma|double|and a sigma.|
-|Trigger|@type|"Trigger"|A trigger is typed.|
+|<a id="Trigger">Trigger</a>|@type|"Trigger"|A trigger is typed.|
 ||text|string|It has a text|
 ||provenance|[Provenance]|and a set of provenance values.|
 
