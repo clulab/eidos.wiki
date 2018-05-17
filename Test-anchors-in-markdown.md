@@ -1,4 +1,4 @@
 |head1|head2|
 |---|---|
-|<a name="i-was-here" id="anchors-in-markdown">anchor to find</a>|value|
+|[](#the-id)anchor to find|value|
 |test|more|
