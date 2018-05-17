@@ -1,4 +1,4 @@
 |head1|head2|
 |---|---|
-|[create an anchor](#anchors-in-markdown)|value|
+|[](#anchors-in-markdown)anchor|value|
 |test|more|
