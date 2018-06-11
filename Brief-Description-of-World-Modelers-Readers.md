@@ -1,1 +1,1 @@
-This document summarizes in plain language the information that is produced by (most) World Modelers readers. Please note that a formal description of the corresponding JSON format is listed in [this document](). 
+This document summarizes in plain language the information that is produced by (most) World Modelers readers. Please note that a formal description of the corresponding JSON format is listed in [this document](JSON LD). 
