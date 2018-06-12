@@ -33,6 +33,8 @@ indicates that `precipitation` is a child of (i.e., a type of) `weather`. The `e
       - "Urban land area below 5m is the total urban land area in square kilometers where the elevation is 5 meters or less."
 ```
 
+Lastly, Eidos entities have states, which aim to capture some quantification information about an entity. For example, in the sentence above, the state of _rainfall_ is _decreased_, and the state of _poverty_ is _significantly increased_. Please see [our paper](http://danebell.info/docs/lrec2018-gradable.pdf) on grounding gradable adjectives to see how we further transform adjectives such as _significant_ into numeric values, given an input distribution. 
+
 The BBN reader *TODO: add content here*
 
 The Pitt/CMU reader *TODO: add content here*
@@ -40,3 +42,5 @@ The Pitt/CMU reader *TODO: add content here*
 Note: please note that all these readers are under very active development, so the content of the taxonomies listed above is very likely to change.
 
 ## Events
+
+Events are relationships that connect two or more entities or other events. 
