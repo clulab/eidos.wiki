@@ -64,6 +64,8 @@ The BBN reader **TODO: add content here**
 
 The Pitt/CMU reader **TODO: add content here**
 
+The University of Arizona reader currently does not extract explicit similarity or coreference events. However, some of this information is captured implicitly through grounding. For example, both _rain_ and _snow_ are grounded to the `precipitation` node in the Eidos taxonomy, which indicates that they are similar, according to this taxonomy. 
+
 ### Other Events
 
 The BBN reader **TODO: add content here**
