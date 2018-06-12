@@ -35,12 +35,40 @@ indicates that `precipitation` is a child of (i.e., a type of) `weather`. The `e
 
 Lastly, Eidos entities have states, which aim to capture some quantification information about an entity. For example, in the sentence above, the state of _rainfall_ is _decreased_, and the state of _poverty_ is _significantly increased_. Please see [our paper](http://danebell.info/docs/lrec2018-gradable.pdf) on grounding gradable adjectives to see how we further transform adjectives such as _significant_ into numeric values, given an input distribution. 
 
-The BBN reader *TODO: add content here*
+The BBN reader **TODO: add content here**
 
-The Pitt/CMU reader *TODO: add content here*
+The Pitt/CMU reader **TODO: add content here**
 
 Note: please note that all these readers are under very active development, so the content of the taxonomies listed above is very likely to change.
 
 ## Events
 
-Events are relationships that connect two or more entities or other events. 
+Events are relationships that connect two or more entities or other events. For example, in the sentence above, the Eidos reader identifies a causal relation between _rainfall_ and _poverty_. In general, we subclassify the events extracted by World Modelers readers into several categories:
+
+### Causation/Correlation
+
+Eidos extracts three event types in this category:
+* **Causation**: this event captures causal dependencies between two entities or events. The example sentence listed above is one such event. Note that the polarity of the causation event (i.e., promotion vs. inhibition) may be captured directly from the event predicate, e.g., when using verbs such as _promotes_, _advances_, or indirectly from the states of the participating entities, e.g., when the increase of one entity causes the increase of another, the polarity of the event is, of course, positive.
+* **Influence**: this event is a weaker form of the above Causation event, used when the polarity of the causal relationship cannot be inferred, e.g., from texts such as _A influences B_.  
+* **Correlation**: this event captures correlations between two entities or events, e.g., from statements such as _A correlates with B_, or _A grows with B_. 
+
+As mentioned above, Eidos extracts these three types of events when they occur between entities or events. When the participants in these events are other events, Eidos aims to "flatten" the extracted representation. For example, from a statement such as _the increase of A due to B causes the decrease of C_, Eidos extracts two causal events conceptually represented as, first: _B promotes A_, and second: _(B promotes A) inhibits C_. The latter event is flattened by using the effect of the inner event (_A_) as the cause of the second: _A inhibits C_. 
+
+The BBN reader **TODO: add content here**
+
+The Pitt/CMU reader **TODO: add content here**
+
+### Similarity/Coreference
+
+The BBN reader **TODO: add content here**
+
+The Pitt/CMU reader **TODO: add content here**
+
+### Other Events
+
+The BBN reader **TODO: add content here**
+
+The Pitt/CMU reader **TODO: add content here**
+
+Eidos does not currently extract any events in this category.
+
