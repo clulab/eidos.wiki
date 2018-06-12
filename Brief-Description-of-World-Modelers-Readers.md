@@ -24,7 +24,14 @@ Currently, readers in World Modelers use different taxonomies for grounding. For
             - rainfall
             - snow
 ```
-indicates the `precipitation` is a child of `weather`. The `examples` block under `precipitation` lists examples of concepts that would be grounded as `precipitation`. Note that this list does not have to be comprehensive. Eidos uses a statistical algorithm for grounding, which allows it to ground concepts it has not seen before such as _hail_ because they are semantically similar to the examples it knows. Optionally, an `OntologyNode` includes a `description` field that provides a natural language description of the corresponding node. 
+indicates that `precipitation` is a child of (i.e., a type of) `weather`. The `examples` block under `precipitation` lists examples of concepts that would be grounded as `precipitation`. Note that this list does not have to be comprehensive. Eidos uses a statistical algorithm for grounding, which allows it to ground concepts it has not seen before such as _hail_ because they are semantically similar to the examples it knows. Optionally, an `OntologyNode` includes a `description` field that provides a natural language description of the corresponding node. For example:
+
+```
+  - OntologyNode:
+    name: Urban_land_area_where_elevation_is_below_5_meters_(sq._km)
+    description:
+      - "Urban land area below 5m is the total urban land area in square kilometers where the elevation is 5 meters or less."
+```
 
 The BBN reader *TODO: add content here*
 
@@ -33,4 +40,3 @@ The Pitt/CMU reader *TODO: add content here*
 Note: please note that all these readers are under very active development, so the content of the taxonomies listed above is very likely to change.
 
 ## Events
-
