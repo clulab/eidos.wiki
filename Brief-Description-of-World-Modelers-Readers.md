@@ -7,4 +7,30 @@ In general, most readers produce entities and events that connect them. We descr
 An entity is a thing that [exists as itself, as a subject or as an object, actually or potentially, concretely or abstractly, physically or not](https://en.wikipedia.org/wiki/Entity). These concepts are typically mentioned in text as nominal phrases. 
 For example, in the sentence _"The decrease in rainfall caused significantly increased poverty in South Sudan."_ the phrases _rainfall_, _poverty_ and _South Sudan_ might be identified by a reader as relevant entities. 
 
-Readers may rely on various strategies to identify relevant entities. For example, [Eidos](https://github.com/clulab/eidos), the University of Arizona reader, relies mostly on syntactic hints to identify entities. The BBN reader relies on [named entity recognition](https://en.wikipedia.org/wiki/Named-entity_recognition), which processes text as a sequence of words, to identify entities.
+Readers may rely on various strategies to identify relevant entities. For example, [Eidos](https://github.com/clulab/eidos), the University of Arizona reader, relies mostly on syntactic hints to identify entities, e.g., any noun phrase can potentially be an entity. The BBN reader relies on [named entity recognition](https://en.wikipedia.org/wiki/Named-entity_recognition), which processes text as a sequence of words, to identify entities.
+
+However, independent of the strategy used to identify candidate entities, all readers _ground_ the recognizes entities to one or more taxonomies, i.e., they assign one or more labels that explain that type of each entity. 
+For example, the type assigned to the entity _South Sudan_ in the example above would be Geo Political Entity (GPE), and the type assigned to _rainfall_ would be Precipitation.
+
+Currently, readers in World Modelers use different taxonomies for grounding. For example, Eidos uses the following two taxonomies: a taxonomy of high-level concepts constructed semi-automatically from a collection of documents from the United Nations, available [here](https://github.com/clulab/eidos/blob/master/src/main/resources/org/clulab/wm/eidos/ontologies/un_ontology.yml), as well a taxonomy of mid-level indicators adapted from the World Development Indicators, available [here](https://github.com/clulab/eidos/blob/master/src/main/resources/org/clulab/wm/eidos/ontologies/wdi_ontology.yml). Both taxonomies have the same [YAML](http://yaml.org) format, where the tree structure is captured through indentation, i.e., each node is the child of a node above that is indented less. Further, the terminal nodes, which is what Eidos uses for grounding, are listed as an `OntologyNode`. For example, in Eidos's high-level ontology, this block:
+
+```
+      - weather:
+        - OntologyNode:
+          name: precipitation
+          examples:
+            - precipitation
+            - rain
+            - rainfall
+            - snow
+```
+indicates the `precipitation` is a child of `weather`. The `examples` block under `precipitation` lists examples of concepts that would be grounded as `precipitation`. Note that this list does not have to be comprehensive. Eidos uses a statistical algorithm for grounding, which allows it to ground concepts it has not seen before such as _hail_ because they are semantically similar to the examples it knows. Optionally, an `OntologyNode` includes a `description` field that provides a natural language description of the corresponding node. 
+
+The BBN reader *TODO: add content here*
+
+The Pitt/CMU reader *TODO: add content here*
+
+Note: please note that all these readers are under very active development, so the content of the taxonomies listed above is very likely to change.
+
+## Events
+
