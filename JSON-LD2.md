@@ -40,7 +40,6 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
 ||**type**|string|?a description of type from the list below,?|
-||?**mentions**?|[Mention]|a list of mentions,|
 ||type|string|a description of type from the list below,|
 ||*trigger*|Trigger|a trigger,|
 ||*state*|[State]|and a set of states.|
