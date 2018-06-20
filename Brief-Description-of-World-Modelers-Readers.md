@@ -2,7 +2,7 @@ This document summarizes in plain language the information that is produced by (
 
 In general, most readers produce entities and events that connect them. We describe both types below.
 
-## Entities
+## Concepts
 
 An entity is a thing that [exists as itself, as a subject or as an object, actually or potentially, concretely or abstractly, physically or not](https://en.wikipedia.org/wiki/Entity). These concepts are typically mentioned in text as nominal phrases. 
 For example, in the sentence _"The decrease in rainfall caused significantly increased poverty in South Sudan."_, the phrases _rainfall_, _poverty_ and _South Sudan_ might be identified by a reader as relevant entities. 
@@ -41,7 +41,7 @@ The Pitt/CMU reader **TODO: add content here**
 
 Note: please note that all these readers are under very active development, so the content of the taxonomies listed above is very likely to change.
 
-## Events
+## Relations
 
 Events are relationships that connect two or more entities or other events. For example, in the sentence above, the Eidos reader identifies a causal relation between _rainfall_ and _poverty_. In general, we subclassify the events extracted by World Modelers readers into several categories:
 
@@ -66,7 +66,7 @@ The Pitt/CMU reader **TODO: add content here**
 
 The University of Arizona reader currently does not extract explicit similarity or coreference events. However, some of this information is captured implicitly through grounding. For example, both _rain_ and _snow_ are grounded to the `precipitation` node in the Eidos taxonomy, which indicates that they are similar, according to this taxonomy. 
 
-### Other Events
+### Other Relations
 
 The BBN reader **TODO: add content here**
 
