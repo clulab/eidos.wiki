@@ -77,19 +77,37 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||value|{@id(Entity or Event)}|and an ID referring to the entity or event.|
 
 
-|**Extraction** type|Argument type|Notes|
-|---|---|---|
-|"entity"||This is just something being there.|
-|"causation"||This is a directed event.|
-||"cause"|This source may appear multiple times.|
-||"effect"|This destination may appear multiple times.|
-|"correlation"||This is an undirected event.|
-||"argument"|The argument must appear multiple times.|
-|**"unification"**||This is an undirected event.|
-||**"argument"**|The argument must appear multiple times.|
-|[general]||Additional, optional arguments may appear beside required arguments.|
-||"time"|This is a temporal description of the event.|
-||"place"|This is a spatial description of the event.|
+|**Extraction** type|**Extraction** subtype|Argument type|Notes|
+|---|---|---|---|
+|"concept"|||This is just something being there.|
+||"entity"|none||
+||"event"|actor||
+|||place||
+|||time||
+|"relation"|||Link between concepts|
+||"causation"||This is a directed event.|
+|||"source"|This source may appear multiple times.|
+|||"destination"|This destination may appear multiple times.|
+||"precondition"||This is a directed event.|
+|||"source"|This source may appear multiple times.|
+|||"destination"|This destination may appear multiple times.|
+||"catalyst"||This is a directed event.|
+|||"source"|This source may appear multiple times.|
+|||"destination"|This destination may appear multiple times.|
+||"mitigation"||This is a directed event.|
+|||"source"|This source may appear multiple times.|
+|||"destination"|This destination may appear multiple times.|
+||"prevention"||This is a directed event.|
+|||"source"|This source may appear multiple times.|
+|||"destination"|This destination may appear multiple times.|
+||"correlation"||This is an undirected event.|
+|||"argument"|The argument must appear multiple times.|
+||**"unification"**||This is a directed event.|
+|||**"group"**|The argument must appear only once.|
+|||**"member"**|The argument must appear only once.|
+||"coreference"||This is a directed event.|
+|||"anchor"|The argument must appear only once.|
+|||"reference"|The argument must appear only once.|
 
 This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
 
