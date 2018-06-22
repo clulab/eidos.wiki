@@ -59,7 +59,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||start|integer|It has an inclusive, 1-based index of the first word of the interval in the sentence|
 ||end|integer|and an inclusive, 1-based index of the last word.|
 |State|@type|"State"|A state is typed.|
-||type|string|It has an Eidos type such as INC, DEC, or QUANT,|
+||type|string|It has an Eidos type such as INC, DEC, or QUANT, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.|
 ||text|string|a text,|
 ||provenance|[Provenance]|a set of provenance values, currently unused,|
 ||modifiers|[Modifier]|and a set of modifiers.|
@@ -98,6 +98,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
 ||"prevention"||This is a directed event.|
+|||"source"|This source may appear multiple times.|
+|||"destination"|This destination may appear multiple times.|
+||"temporallyPrecedes"||This is a directed event.|
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
 ||"correlation"||This is an undirected event.|
