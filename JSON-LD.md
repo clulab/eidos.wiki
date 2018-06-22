@@ -112,6 +112,14 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |||"anchor"|The argument must appear only once.|
 |||"reference"|The argument must appear only once.|
 
+|**State** type|Value type|Notes|
+|---|---|---|
+|INCREASE||Indicates that the Concept has been increased.|
+|DECREASE||Indicates that the Concept has been increased.|
+|QUANT||The gradable adjective associated with the Concept.|
+|POLARITY||The negation status of the Concept.|
+
+
 This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
 
 ```JSONLD
