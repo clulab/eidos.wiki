@@ -118,6 +118,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |DECREASE||Indicates that the Concept has been increased.|
 |QUANT||The gradable adjective associated with the Concept.|
 |POLARITY||The negation status of the Concept.|
+|TENSE||Past, present, or future.|
 
 
 This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
