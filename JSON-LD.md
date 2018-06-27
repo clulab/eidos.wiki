@@ -39,8 +39,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||canonicalName|string|a canonical name,|
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
-||**type**|string|?a description of type from the list below,?|
-||type|string|a description of type from the list below,|
+||**type**|string|a description of type from the list below,|
+||subtype|string|a description of subtype from the list below,|
 ||*trigger*|Trigger|a trigger,|
 ||*state*|[State]|and a set of states.|
 ||*arguments*|[Argument]|and a list of arguments.|
