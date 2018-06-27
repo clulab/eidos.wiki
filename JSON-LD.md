@@ -85,30 +85,30 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |||place||
 |||time||
 |"relation"|||Link between concepts|
-||"causation"||This is a directed event.|
+||"causation"||This is a directed relation.|
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
-||"precondition"||This is a directed event.|
+||"precondition"||The "source" concept must have occurred/begun for the "destination" concept to happen. This is a directed relation.|
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
-||"catalyst"||This is a directed event.|
+||"catalyst"||The "source" concept increases the intensity of the "destination" concept, but does not cause the "destination" concept. This is a directed relation.|
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
-||"mitigation"||This is a directed event.|
+||"mitigation"||The "source" concept decreases the intensity of the "destination" concept, but does not cause the "destination" concept. This is a directed relation.|
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
-||"prevention"||This is a directed event.|
+||"prevention"||The "source" concept will stop or prevent the 'destination' concept. This is a directed relation.|
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
-||"temporallyPrecedes"||This is a directed event.|
+||"temporallyPrecedes"||The "source" concept occurs before the 'destination' concept. This is a directed relation.|
 |||"source"|This source may appear multiple times.|
 |||"destination"|This destination may appear multiple times.|
-||"correlation"||This is an undirected event.|
+||"correlation"||This is an undirected relation.|
 |||"argument"|The argument must appear multiple times.|
-||**"unification"**||This is a directed event.|
+||**"unification"**||This is a directed relation.|
 |||**"group"**|The argument must appear only once.|
 |||**"member"**|The argument must appear only once.|
-||"coreference"||This is a directed event.|
+||"coreference"||This is a directed relation.|
 |||"anchor"|The argument must appear only once.|
 |||"reference"|The argument must appear only once.|
 
@@ -117,8 +117,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |INCREASE||Indicates that the Concept has been increased.|
 |DECREASE||Indicates that the Concept has been increased.|
 |QUANT||The gradable adjective associated with the Concept.|
-|POLARITY||The negation status of the Concept.|
-|TENSE||Past, present, or future.|
+|polarity||Negative when it is explicitly indicated that the Event did not occur. All other Events are Positive.|
+|modality||Asserted when the author or speaker makes reference to it as though it were a real occurrence. All other Events are Other.|
+|genericity||Specific if it is a singular occurrence at a particular place and time, or a finite set of such occurrences. All other Events are Generic.|
 
 
 This example shows valid JSON-LD syntax and links between elements, even though the linguistic analysis is fabricated.
