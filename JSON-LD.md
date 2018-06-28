@@ -42,24 +42,24 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||**type**|string|a description of type from the list below,|
 ||subtype|string|a description of subtype from the list below,|
 ||*trigger*|Trigger|a trigger,|
-||*state*|[State]|and a set of states.|
+||*states*|[State]|and a set of states.|
 ||*arguments*|[Argument]|and a list of arguments.|
 |Grounding|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
 |Provenance|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
-||**documentCharPositions**|[Interval]|an interval for characters within the document,|
+||**documentCharPositions**|Interval|an interval for characters within the document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
-||**sentenceWordPositions**|[Interval]|and an interval for words within the sentence.|
+||**sentenceWordPositions**|Interval|and an interval for words within the sentence.|
 |**Mention**|**@type**|{@type(Mention)}|A mention is typed.|
 ||**provenance**|Provenance|It has a provenace value|
 ||**text**|string|and a text.|
 |Interval|@type|"Interval"|An interval is typed.|
-||start|integer|It has an inclusive, 1-based index of the first word of the interval in the sentence|
-||end|integer|and an inclusive, 1-based index of the last word.|
+||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
+||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
 |State|@type|"State"|A state is typed.|
-||type|string|It has an Eidos type such as INC, DEC, or QUANT, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.|
+||type|string|It has an Eidos type such as INC, DEC, or QUANT, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.| 
 ||text|string|a text,|
 ||provenance|[Provenance]|a set of provenance values, currently unused,|
 ||modifiers|[Modifier]|and a set of modifiers.|
@@ -71,6 +71,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||sigma|double|and a sigma.|
 |Trigger|@type|"Trigger"|A trigger is typed.|
 ||text|string|It has a text|
+||text|string|Head word of the trigger.|
 ||provenance|[Provenance]|and a set of provenance values.|
 |Argument|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
