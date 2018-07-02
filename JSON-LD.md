@@ -55,9 +55,6 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||**documentCharPositions**|Interval|an interval for characters within the document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
 ||**sentenceWordPositions**|Interval|and an interval for words within the sentence.|
-|<a id="Mention">**Mention**</a>|**@type**|{@type(Mention)}|A mention is typed.|
-||**provenance**|Provenance|It has a provenance value|
-||**text**|string|and a text.|
 |<a id="Interval">Interval</a>|@type|"Interval"|An interval is typed.|
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
