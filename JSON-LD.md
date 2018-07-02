@@ -4,21 +4,21 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 
 |Name|Property|Type|Description|
 |---|---|---|---|
-|Corpus|@type|"Corpus"|A corpus is typed.|
+|<a id="Corpus">Corpus</a>|@type|"Corpus"|A corpus is typed.|
 ||documents|[Document]|It has a list of documents|
 ||extractions|[**Extraction**]|and a set of mixed extractions.|
-|Document|@type|"Document"|A document is typed|
+|<a id="Document">Document</a>|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
 ||**text**|string|some text,|
 ||**location**|string|a human-interpretable indication of where the text was found,|
 ||sentences|[Sentence]|a list of sentences,|
-|Sentence|@type|"Sentence"|A sentence is typed|
+|<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
 ||words|[Word]|a list of words,|
 ||dependencies|[Dependency]|and a set of universal enhanced dependencies|
-|Word|@type|"Word"|A word is typed|
+|<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
 ||tag|string|a tag from the Penn Treebank tag set,|
@@ -27,11 +27,11 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||endOffset|integer|an exclusive, 0-based index of the last letter of the word,|
 ||lemma|string|a lemma,|
 ||chunk|string|and a chunk.|
-|Dependency|@type|"Dependency"|A dependency is typed.|
+|<a id="Dependency">Dependency</a>|@type|"Dependency"|A dependency is typed.|
 ||source|{@id(Word)}|It has a source ID referring to a Word,|
 ||destination|{@id(Word)}|a destination ID referring to a Word,|
 ||relation|string|and a relation.|
-|Extraction|@type|"Extraction"|An extraction is typed|
+|<a id="Extraction">Extraction</a>|@type|"Extraction"|An extraction is typed|
 ||@id|IRI|and provided an ID.|
 ||**type**|string|a description of type from the list below,|
 ||subtype|string|a description of subtype from the list below,|
@@ -47,36 +47,36 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="Groundings">**Groundings**</a>|**@type**|"Groundings"|A groundings is typed.|
 ||**name**|string|It has a name such as "un", "wdi", or "fao"|
 ||**values**|[Grounding]|and a list of grounding values.|
-|Grounding|@type|"Grounding"|A grounding is typed.|
+|<a id="Grounding">Grounding</a>|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
-|Provenance|@type|"Provenance"|A "provenance" is typed.|
+|<a id="Provenance">Provenance</a>|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
 ||**documentCharPositions**|Interval|an interval for characters within the document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
 ||**sentenceWordPositions**|Interval|and an interval for words within the sentence.|
-|**Mention**|**@type**|{@type(Mention)}|A mention is typed.|
-||**provenance**|Provenance|It has a provenace value|
+|<a id="Mention">**Mention**</a>|**@type**|{@type(Mention)}|A mention is typed.|
+||**provenance**|Provenance|It has a provenance value|
 ||**text**|string|and a text.|
-|Interval|@type|"Interval"|An interval is typed.|
+|<a id="Interval">Interval</a>|@type|"Interval"|An interval is typed.|
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
-|State|@type|"State"|A state is typed.|
+|<a id="State">State</a>|@type|"State"|A state is typed.|
 ||type|string|It has an Eidos type such as INC, DEC, or QUANT, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.| 
 ||text|string|a text,|
 ||provenance|[Provenance]|a set of provenance values, currently unused,|
 ||modifiers|[Modifier]|and a set of modifiers.|
-|Modifier|@type|"Modifier"|A modifier is typed.|
+|<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
 ||text|string|It has a text,|
 ||provenance|[Provenance]|a set of provenance values, currently unused,|
 ||intercept|double|an intercept,|
 ||mu|double|a mu,|
 ||sigma|double|and a sigma.|
-|Trigger|@type|"Trigger"|A trigger is typed.|
+|<a id="Trigger">Trigger</a>|@type|"Trigger"|A trigger is typed.|
 ||text|string|It has a text|
 ||text|string|Head word of the trigger.|
 ||provenance|[Provenance]|and a set of provenance values.|
-|Argument|@type|"Argument"|An argument is typed.|
+|<a id="Argument">Argument</a>|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
 ||value|{@id(Extraction)}|and an ID referring to the extraction.|
 
