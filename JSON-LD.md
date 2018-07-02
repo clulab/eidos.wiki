@@ -39,11 +39,14 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
 ||canonicalName|string|a canonical name,|
-||grounding|[Grounding]|a list of groundings,|
+||**groundings**|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
 ||*trigger*|Trigger|a trigger,|
 ||*states*|[State]|and a set of states.|
 ||*arguments*|[Argument]|and a list of arguments.|
+|<a id="Groundings">**Groundings**</a>|**@type**|"Groundings"|A groundings is typed.|
+||**name**|string|It has a name such as "un", "wdi", "fao", or "domain"|
+||**values**|[Grounding]|and a list of grounding values.|
 |Grounding|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
