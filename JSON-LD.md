@@ -33,14 +33,14 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||relation|string|and a relation.|
 |Extraction|@type|"Extraction"|An extraction is typed|
 ||@id|IRI|and provided an ID.|
+||**type**|string|a description of type from the list below,|
+||subtype|string|a description of subtype from the list below,|
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
 ||canonicalName|string|a canonical name,|
 ||grounding|[Grounding]|a list of groundings,|
 ||provenance|[Provenance]|a set of provenance values,|
-||**type**|string|a description of type from the list below,|
-||subtype|string|a description of subtype from the list below,|
 ||*trigger*|Trigger|a trigger,|
 ||*states*|[State]|and a set of states.|
 ||*arguments*|[Argument]|and a list of arguments.|
@@ -75,7 +75,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||provenance|[Provenance]|and a set of provenance values.|
 |Argument|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
-||value|{@id(Entity or Event)}|and an ID referring to the entity or event.|
+||value|{@id(Extraction)}|and an ID referring to the extraction.|
 
 
 |**Extraction** type|**Extraction** subtype|Argument type|Notes|
@@ -132,8 +132,7 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "Corpus" : "https://w3id.org/wm/cag/Corpus",
     "Dependency" : "https://w3id.org/wm/cag/Dependency",
     "Document" : "https://w3id.org/wm/cag/Document",
-    "Entity" : "https://w3id.org/wm/cag/Entity",
-    "Event" : "https://w3id.org/wm/cag/Event",
+    "Extraction" : "https://w3id.org/wm/cag/Extraction",
     "Interval" : "https://w3id.org/wm/cag/Interval",
     "Modifier" : "https://w3id.org/wm/cag/Modifier",
     "Provenance" : "https://w3id.org/wm/cag/Provenance",
@@ -214,8 +213,10 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     } ]
   } ],
   "extractions" : [ {
-    "@type" : "Entity",
-    "@id" : "_:Entity_1",
+    "@type" : "Extraction",
+    "@id" : "_:Extraction_1",
+    "type" : "concept",
+    "subtype" : "entity",
     "labels" : [ "NounPhrase", "Entity" ],
     "text" : "world",
     "rule" : "simple-np",
@@ -256,8 +257,10 @@ This example shows valid JSON-LD syntax and links between elements, even though 
       } ]
     } ]
   }, {
-    "@type" : "Event",
-    "@id" : "_:Event_1",
+    "@type" : "Extraction",
+    "@id" : "_:Extraction_2",
+    "type" : "relation",
+    "subtype" : "causation",
     "labels" : [ "Causal", "DirectedRelation", "EntityLinker", "Event" ],
     "text" : "Hello",
     "rule" : "dueToSyntax1-Causal",
@@ -294,23 +297,24 @@ This example shows valid JSON-LD syntax and links between elements, even though 
         }
       } ]
     },
-    "type" : "causation",
     "arguments" : [ {
       "@type" : "Argument",
-      "type" : "cause",
+      "type" : "source",
       "value" : {
-        "@id" : "_:Entity_1"
+        "@id" : "_:Extraction_1"
       }
     }, {
       "@type" : "Argument",  
-      "type" : "effect",
+      "type" : "destination",
       "value" : {
-        "@id" : "_:Event_2"
+        "@id" : "_:Extraction_3"
       }
     } ]
   }, {
-    "@type" : "Event",
-    "@id" : "_:Event_2",
+    "@type" : "Extraction",
+    "@id" : "_:Extraction_3",
+    "type" : "relation",
+    "subtype" : "correlation",
     "labels" : [ "Correlation", "UndirectedRelation", "EntityLinker", "Event" ],
     "text" : "world",
     "rule" : "dueToSyntax1-Causal",
@@ -347,18 +351,17 @@ This example shows valid JSON-LD syntax and links between elements, even though 
         }
       } ]
     },
-    "type" : "correlation",
     "arguments" : [ {
       "@type" : "Argument",
       "type" : "argument",
       "value" : {
-        "@id" : "_:Event_1"
+        "@id" : "_:Extraction_2"
       }
     }, {
       "@type" : "Argument",
       "type" : "argument",
       "value" : {
-        "@id" : "_:Entity_1"
+        "@id" : "_:Extraction_1"
       }
     } ]
   } ]
