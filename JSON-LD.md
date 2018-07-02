@@ -45,7 +45,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||*states*|[State]|and a set of states.|
 ||*arguments*|[Argument]|and a list of arguments.|
 |<a id="Groundings">**Groundings**</a>|**@type**|"Groundings"|A groundings is typed.|
-||**name**|string|It has a name such as "un", "wdi", "fao", or "domain"|
+||**name**|string|It has a name such as "un", "wdi", or "fao"|
 ||**values**|[Grounding]|and a list of grounding values.|
 |Grounding|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
