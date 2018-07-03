@@ -56,6 +56,7 @@ The JSON-LD output format for Eidos is documented in the table below.  An exampl
 ||canonicalName|string|a canonical name,|
 ||**groundings**|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
+||trigger|Trigger|a trigger,|
 ||arguments|[{@id(Entity, DirectedRelation, or UndirectedRelation)}]|and a set of IDs to argument extractions.|
 |<a id="Groundings">**Groundings**</a>|**@type**|"Groundings"|A groundings is typed.|
 ||**name**|string|It has a name such as "un", "wdi", "fao", or "domain"|
