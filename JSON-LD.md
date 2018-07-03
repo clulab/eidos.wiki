@@ -149,7 +149,7 @@ This example shows valid JSON-LD syntax and links between elements, even though 
     "sentences" : [ {
       "@type" : "Sentence",
       "@id" : "_:Sentence_1",
-      "text" : "Hello , world !",
+      "text" : "Hello, world!",
       "words" : [ {
         "@type" : "Word",
         "@id" : "_:Word_1",
