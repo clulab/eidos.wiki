@@ -8,7 +8,7 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [README](https://github.com/clulab/eidos) is part of the source code and provides significant background information.
 
-  [API output examples](../API-output-examples) shows example output from the code snippets that are part of the document above.
+  [API output examples](../API-output-examples) shows output from the code snippets that are part of the document above.
 
 * Low-level description
 
