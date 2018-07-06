@@ -2,22 +2,22 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
 * Top-level description
 
-  [Brief Description of World Modelers Readers](../Brief-Description-of-World-Modelers-Readers) describes Eidos and other readers from a high level.
+  [Brief Description of World Modelers Readers](./Brief-Description-of-World-Modelers-Readers) describes Eidos and other readers from a high level.
 
 * Mid-level description
 
   [README](https://github.com/clulab/eidos) is part of the source code and provides significant background information.  You may have to scroll down to see the contents of the document.
 
-  [API output examples](../API-output-examples) shows output from the code snippets that are part of the document above.
+  [API output examples](./API-output-examples) shows output from the code snippets that are part of the document above.
 
 * Low-level description
 
-  [JSON-LD](../JSON-LD) describes in detail the main output format that is used for import by modelers.
+  [JSON-LD](./JSON-LD) describes in detail the main output format that is used for import by modelers.
   
   [ScalaDoc for Eidos](https://clulab.github.io/eidos) hosts the automatically generated Scala/Java documentation for the system.
 
 * Behind the scenes
 
-  [Unit-Test-Protocol](../Unit-Test-Protocol) details the testing procedure for Eidos developers.
+  [Unit-Test-Protocol](./Unit-Test-Protocol) details the testing procedure for Eidos developers.
 
-  [JSON LD Obsolete](../JSON-LD---Obsolete) documents a now depricated version of the output format.
+  [JSON LD Obsolete](./JSON-LD---Obsolete) documents a now depricated version of the output format.
