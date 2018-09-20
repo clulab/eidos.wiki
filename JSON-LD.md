@@ -10,14 +10,15 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="Document">Document</a>|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
-||**text**|string|some text,|
-||**location**|string|a human-interpretable indication of where the text was found,|
-||sentences|[Sentence]|a list of sentences,|
+||text|string|some text,|
+||location|string|a human-interpretable indication of where the text was found,|
+||sentences|[Sentence]|and a list of sentences.|
 |<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
 ||words|[Word]|a list of words,|
-||dependencies|[Dependency]|and a set of universal enhanced dependencies|
+||dependencies|[Dependency]|a set of universal enhanced dependencies,|
+||**timexes**|**[TimeExpression]**|and a list of time expressions.|
 |<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
@@ -26,35 +27,36 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||startOffset|integer|an inclusive, 0-based index of the first letter of the word in the text,|
 ||endOffset|integer|an exclusive, 0-based index of the last letter of the word,|
 ||lemma|string|a lemma,|
-||chunk|string|and a chunk.|
+||chunk|string|a chunk,|
+||**norm**|string|and a norm, including "B-TIME" or "I-TIME"|
 |<a id="Dependency">Dependency</a>|@type|"Dependency"|A dependency is typed.|
 ||source|{@id(Word)}|It has a source ID referring to a Word,|
 ||destination|{@id(Word)}|a destination ID referring to a Word,|
 ||relation|string|and a relation.|
 |<a id="Extraction">Extraction</a>|@type|"Extraction"|An extraction is typed|
 ||@id|IRI|and provided an ID.|
-||**type**|string|a description of type from the list below,|
+||type|string|a description of type from the list below,|
 ||subtype|string|a description of subtype from the list below,|
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
 ||canonicalName|string|a canonical name,|
-||**groundings**|[Groundings]|a list of groundings(es),|
+||groundings|[Groundings]|a list of groundings(es),|
 ||provenance|[Provenance]|a set of provenance values,|
 ||*trigger*|Trigger|a trigger,|
 ||*states*|[State]|and a set of states.|
 ||*arguments*|[Argument]|and a list of arguments.|
-|<a id="Groundings">**Groundings**</a>|**@type**|"Groundings"|A groundings is typed.|
-||**name**|string|It has a name such as "un", "wdi", or "fao"|
-||**values**|[Grounding]|and a list of grounding values.|
+|<a id="Groundings">Groundings</a>|@type|"Groundings"|A groundings is typed.|
+||name|string|It has a name such as "un", "wdi", or "fao"|
+||values|[Grounding]|and a list of grounding values.|
 |<a id="Grounding">Grounding</a>|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
 |<a id="Provenance">Provenance</a>|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(Document)}|It has a document ID referring to a Document,|
-||**documentCharPositions**|Interval|an interval for characters within the document,|
+||documentCharPositions|Interval|an interval for characters within the document,|
 ||sentence|{@id(Sentence)}|a sentence ID referring to a Sentence,|
-||**sentenceWordPositions**|Interval|and an interval for words within the sentence.|
+||sentenceWordPositions|Interval|and an interval for words within the sentence.|
 |<a id="Interval">Interval</a>|@type|"Interval"|An interval is typed.|
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
