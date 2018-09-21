@@ -78,6 +78,17 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="Argument">Argument</a>|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
 ||value|{@id(Extraction)}|and an ID referring to the extraction.|
+|**<a id="TimeExpression">TimeExpression</a>**|@type|"TimeExpression"|A time expression is typed|
+||@id|IRI|and provided with an ID.|
+||startOffset|integer|It has a starting, zero-based character offset into the sentence text,|
+||endOffset|integer|and an ending, exclusive character offset,|
+||text|string|along with the actual text determined by the offsets,|
+||intervals|[TimeInterval]|and a list of time intervals.|
+|**<a id="TimeInterval">TimeInterval</a>**|@type|"TimeInterval"|A time interval is typed|
+||@id|IRI|and provided with an ID.|
+||start|string|It starts (in ISO-8601 format),|
+||end|string|it ends (in ISO-8601 format),|
+||duration|integer|and lasts for a number of seconds.|
 
 
 |**Extraction** type|**Extraction** subtype|Argument type|Notes|
