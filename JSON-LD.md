@@ -35,8 +35,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||relation|string|and a relation.|
 |<a id="Extraction">Extraction</a>|@type|"Extraction"|An extraction is typed|
 ||@id|IRI|and provided an ID.|
-||type|string|a description of type from the list below,|
-||subtype|string|a description of subtype from the list below,|
+||type|string|a description of type from the <a href="ExtractionType">list</a> below,|
+||subtype|string|a description of subtype from the <a href="ExtractionSubtype">list</a> below,|
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
@@ -91,7 +91,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||duration|integer|and it lasts for a number of seconds.|
 
 
-|**Extraction** type|**Extraction** subtype|Argument type|Notes|
+|<a id="ExtractionType">Extraction type</a>|<a id="ExtractionSubtype">Extraction subtype</a>|Argument type|Notes|
 |---|---|---|---|
 |"concept"|||This is just something being there.|
 ||"entity"|none||
@@ -119,9 +119,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |||"destination"|This destination may appear multiple times.|
 ||"correlation"||This is an undirected relation.|
 |||"argument"|The argument must appear multiple times.|
-||**"unification"**||This is a directed relation.|
-|||**"group"**|The argument must appear only once.|
-|||**"member"**|The argument must appear only once.|
+||"unification"||This is a directed relation.|
+|||"group"|The argument must appear only once.|
+|||"member"|The argument must appear only once.|
 ||"coreference"||This is a directed relation.|
 |||"anchor"|The argument must appear only once.|
 |||"reference"|The argument must appear only once.|
