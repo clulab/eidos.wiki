@@ -35,8 +35,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||relation|string|and a relation.|
 |<a id="Extraction">Extraction</a>|@type|"Extraction"|An extraction is typed|
 ||@id|IRI|and provided an ID.|
-||type|string|a description of type from the <a href="ExtractionType">list</a> below,|
-||subtype|string|a description of subtype from the <a href="ExtractionSubtype">list</a> below,|
+||type|string|a description of type from the <a href="#ExtractionType">list</a> below,|
+||subtype|string|a description of subtype from the <a href="#ExtractionSubtype">list</a> below,|
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
