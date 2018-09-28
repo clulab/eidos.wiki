@@ -133,7 +133,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |DEC||Indicates that the Concept has been increased.|
 |QUANT||The gradable adjective associated with the Concept.|
 |**TIMEX**|{@id(TimeExpression)}|This is an ID referring to a time expression.|
-|**HEDGE**||Indicates that the extraction has been hedged.|
+|**HEDGE**||Indicates that the Extraction has been hedged.|
 |polarity||Negative when it is explicitly indicated that the Event did not occur. All other Events are Positive.|
 |modality||Asserted when the author or speaker makes reference to it as though it were a real occurrence. All other Events are Other.|
 |genericity||Specific if it is a singular occurrence at a particular place and time, or a finite set of such occurrences. All other Events are Generic.|
