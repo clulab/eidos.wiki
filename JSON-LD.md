@@ -63,7 +63,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="State">State</a>|@type|"State"|A state is typed.|
 ||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, or **HEDGE**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
 ||text|string|a text,|
-||value|value type|a value of type <a href="#ValueType">detailed</a> below,
+||**value**|value_type|a value of type <a href="#ValueType">detailed</a> below,
 ||provenance|[Provenance]|a set of provenance values, currently unused,|
 ||modifiers|[Modifier]|and a set of modifiers.|
 |<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
