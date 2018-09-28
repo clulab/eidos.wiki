@@ -61,8 +61,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
 |<a id="State">State</a>|@type|"State"|A state is typed.|
-||type|string|It has an Eidos type such as INC, DEC, QUANT, or TIMEX, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
+||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, or **HEDGE**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
 ||text|string|a text,|
+||value|value type|a value of type <a href="#ValueType">detailed</a> below,
 ||provenance|[Provenance]|a set of provenance values, currently unused,|
 ||modifiers|[Modifier]|and a set of modifiers.|
 |<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
@@ -126,12 +127,13 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |||"anchor"|The argument must appear only once.|
 |||"reference"|The argument must appear only once.|
 
-|<a id="StateType">State type</a>|Value type|Notes|
+|<a id="StateType">State type</a>|<a id="ValueType">Value type</a>|Notes|
 |---|---|---|
 |INC||Indicates that the Concept has been increased.|
 |DEC||Indicates that the Concept has been increased.|
 |QUANT||The gradable adjective associated with the Concept.|
 |**TIMEX**|{@id(TimeExpression)}|This is an ID referring to a time expression.|
+|**HEDGE**||Indicates that the extraction has been hedged.|
 |polarity||Negative when it is explicitly indicated that the Event did not occur. All other Events are Positive.|
 |modality||Asserted when the author or speaker makes reference to it as though it were a real occurrence. All other Events are Other.|
 |genericity||Specific if it is a singular occurrence at a particular place and time, or a finite set of such occurrences. All other Events are Generic.|
