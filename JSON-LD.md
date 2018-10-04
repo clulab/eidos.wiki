@@ -16,9 +16,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||sentences|[Sentence]|and a list of sentences.|
 |**DCT**|@type|"DCT"|A document creation time is typed|
 ||@id|IRI|and provided an ID.|
-||text|string|It has a text,|
-||start|?|a starting point in time,|
-||end|?|and an ending point in time.|
+||text|string|It has a text.|
+||start|string|It starts (in ISO-8601 format)|
+||end|string|and ends.|
 |<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
