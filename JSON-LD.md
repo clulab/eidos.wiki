@@ -12,7 +12,13 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||title|string|It has a title,|
 ||text|string|some text,|
 ||location|string|a human-interpretable indication of where the text was found,|
+||**dct**|**DCT**|a document creation time,|
 ||sentences|[Sentence]|and a list of sentences.|
+|**DCT**|@type|"DCT"|A document creation time is typed|
+||@id|IRI|and provided an ID.|
+||text|string|It has a text,|
+||start|?|a starting point in time,|
+||end|?|and an ending point in time.|
 |<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
