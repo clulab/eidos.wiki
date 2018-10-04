@@ -18,7 +18,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text.|
 ||start|string|It starts (in ISO-8601 format)|
-||end|string|and ends.|
+||end|string|and ends (in ISO-8601 format).|
 |<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
