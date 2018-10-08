@@ -67,7 +67,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
 |<a id="State">State</a>|@type|"State"|A state is typed.|
-||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, **HEDGE**, or **NEGATION**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
+||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, **HEDGE**, **NEGATION**, or **PROP**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
 ||text|string|a text,|
 ||**value**|value_type|a value of type <a href="#ValueType">detailed</a> below,
 ||provenance|[Provenance]|a set of provenance values, currently unused,|
@@ -141,6 +141,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |**TIMEX**|{@id(TimeExpression)}|This is an ID referring to a time expression.|
 |**HEDGE**||Indicates that the Extraction has been hedged.|
 |**NEGATION**||Indicates that the Extraction has been negated.|
+|**PROP**||Indicates a property such as price, distance, weight, or volume.|
 |polarity||Negative when it is explicitly indicated that the Event did not occur. All other Events are Positive.|
 |modality||Asserted when the author or speaker makes reference to it as though it were a real occurrence. All other Events are Other.|
 |genericity||Specific if it is a singular occurrence at a particular place and time, or a finite set of such occurrences. All other Events are Generic.|
