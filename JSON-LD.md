@@ -24,7 +24,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||text|string|It has a text,|
 ||words|[Word]|a list of words,|
 ||dependencies|[Dependency]|a set of universal enhanced dependencies,|
-||**timexes**|**[TimeExpression]**|and a list of time expressions.|
+||**timexes**|**[TimeExpression]**|a list of time expressions,|
+||**geoids**|**[GeoidPhrase]**|and a list of geographic identifier phrases.|
 |<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
@@ -96,7 +97,12 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||start|string|It starts (in ISO-8601 format),|
 ||end|string|it ends (in ISO-8601 format),|
 ||duration|integer|and it lasts for a number of seconds.|
-
+|**<a id="GeoidPhrase">GeoidPhrase</a>**|@type|"GeoidPhrase"|A geographic identifier phrase is typed|
+||@id|IRI|and provided with an ID.|
+||startOffset|integer|It has a starting, zero-based character offset into the sentence text,|
+||endOffset|integer|and an ending, exclusive character offset,|
+||text|string|along with the actual text determined by the offsets,|
+||geoID|string|and a geographic identifier.|
 
 |<a id="ExtractionType">Extraction type</a>|<a id="ExtractionSubtype">Extraction subtype</a>|Argument type|Notes|
 |---|---|---|---|
