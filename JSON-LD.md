@@ -5,8 +5,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |Name|Property|Type|Description|
 |---|---|---|---|
 |<a id="Corpus">Corpus</a>|@type|"Corpus"|A corpus is typed.|
-||documents|[Document]|It has a list of documents|
-||extractions|[Extraction]|and a set of mixed extractions.|
+||documents|[<a href="#Document">Document</a>]|It has a list of documents|
+||extractions|[<a href="#Extraction">Extraction</a>]|and a set of mixed extractions.|
 |<a id="Document">Document</a>|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
