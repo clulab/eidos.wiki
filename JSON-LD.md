@@ -61,9 +61,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||value|string|and a matching value.|
 |<a id="Provenance">Provenance</a>|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(<a href="#user-content-Document">Document</a>)}|It has a document ID referring to a Document,|
-||documentCharPositions|Interval|an interval for characters within the document,|
+||documentCharPositions|<a href="#user-content-Interval">Interval</a>|an interval for characters within the document,|
 ||sentence|{@id(<a href="#user-content-Sentence">Sentence</a>)}|a sentence ID referring to a Sentence,|
-||sentenceWordPositions|Interval|and an interval for words within the sentence.|
+||sentenceWordPositions|<a href="#user-content-Interval">Interval</a>|and an interval for words within the sentence.|
 |<a id="Interval">Interval</a>|@type|"Interval"|An interval is typed.|
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
