@@ -158,18 +158,18 @@ This example shows valid JSON-LD syntax and links between elements, even though 
 ```JSONLD
 {
   "@context" : {
-    "Argument" : "https://w3id.org/wm/cag/Argument",
-    "Corpus" : "https://w3id.org/wm/cag/Corpus",
-    "Dependency" : "https://w3id.org/wm/cag/Dependency",
-    "Document" : "https://w3id.org/wm/cag/Document",
-    "Extraction" : "https://w3id.org/wm/cag/Extraction",
-    "Interval" : "https://w3id.org/wm/cag/Interval",
-    "Modifier" : "https://w3id.org/wm/cag/Modifier",
-    "Provenance" : "https://w3id.org/wm/cag/Provenance",
-    "Sentence" : "https://w3id.org/wm/cag/Sentence",
-    "State" : "https://w3id.org/wm/cag/State",
-    "Trigger" : "https://w3id.org/wm/cag/Trigger",
-    "Word" : "https://w3id.org/wm/cag/Word"
+    "Argument" : "https://w3id.org/wm/cag/argument",
+    "Corpus" : "https://w3id.org/wm/cag/corpus",
+    "Dependency" : "https://w3id.org/wm/cag/dependency",
+    "Document" : "https://w3id.org/wm/cag/document",
+    "Extraction" : "https://w3id.org/wm/cag/extraction",
+    "Interval" : "https://w3id.org/wm/cag/interval",
+    "Modifier" : "https://w3id.org/wm/cag/modifier",
+    "Provenance" : "https://w3id.org/wm/cag/provenance",
+    "Sentence" : "https://w3id.org/wm/cag/sentence",
+    "State" : "https://w3id.org/wm/cag/state",
+    "Trigger" : "https://w3id.org/wm/cag/trigger",
+    "Word" : "https://w3id.org/wm/cag/word"
   },
   "@type" : "Corpus",
   "documents" : [ {
