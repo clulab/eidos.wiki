@@ -5,15 +5,15 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |Name|Property|Type|Description|
 |---|---|---|---|
 |<a id="Corpus">Corpus</a>|@type|"Corpus"|A corpus is typed.|
-||documents|[<a href="#user-content-Document">Document</a>]|It has a list of documents|
-||extractions|[<a href="#user-content-Extraction">Extraction</a>]|and a set of mixed extractions.|
+||documents|[<a href="#user-content-document">Document</a>]|It has a list of documents|
+||extractions|[<a href="#user-content-extraction">Extraction</a>]|and a set of mixed extractions.|
 |<a id="Document">Document</a>|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
 ||title|string|It has a title,|
 ||text|string|some text,|
 ||location|string|a human-interpretable indication of where the text was found,|
-||**dct**|**<a href="#user-content-DCT">DCT</a>**|a document creation time,|
-||sentences|[<a href="#user-content-Sentence">Sentence</a>]|and a list of sentences.|
+||**dct**|**<a href="#user-content-dct">DCT</a>**|a document creation time,|
+||sentences|[<a href="#user-content-sentence">Sentence</a>]|and a list of sentences.|
 |**<a id="DCT">DCT</a>**|@type|"DCT"|A document creation time is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text.|
@@ -22,10 +22,10 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
-||words|[<a href="#user-content-Word">Word</a>]|a list of words,|
-||dependencies|[<a href="#user-content-Dependency">Dependency</a>]|a set of universal enhanced dependencies,|
-||**timexes**|**[<a href="#user-content-TimeExpression">TimeExpression</a>]**|a list of time expressions,|
-||**geolocs**|**[<a href="#user-content-GeoLocation">GeoLocation</a>]**|and a list of geographic location records.|
+||words|[<a href="#user-content-word">Word</a>]|a list of words,|
+||dependencies|[<a href="#user-content-dependency">Dependency</a>]|a set of universal enhanced dependencies,|
+||**timexes**|**[<a href="#user-content-timeexpression">TimeExpression</a>]**|a list of time expressions,|
+||**geolocs**|**[<a href="#user-content-geolocation">GeoLocation</a>]**|and a list of geographic location records.|
 |<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
@@ -38,60 +38,60 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||**norm**|string|and a norm, including "B-TIME" or "I-TIME"|
 |<a id="Dependency">Dependency</a>|@type|"Dependency"|A dependency is typed.|
 ||source|{@id(<a href="#user-content-Word">Word</a>)}|It has a source ID referring to a Word,|
-||destination|{@id(<a href="#user-content-Word">Word</a>)}|a destination ID referring to a Word,|
+||destination|{@id(<a href="#user-content-word">Word</a>)}|a destination ID referring to a Word,|
 ||relation|string|and a relation.|
 |<a id="Extraction">Extraction</a>|@type|"Extraction"|An extraction is typed|
 ||@id|IRI|and provided an ID.|
-||type|string|a description of type from the <a href="#ExtractionType">list</a> below,|
-||subtype|string|a description of subtype from the <a href="#ExtractionSubtype">list</a> below,|
+||type|string|a description of type from the <a href="#user-content-extractiontype">list</a> below,|
+||subtype|string|a description of subtype from the <a href="#user-content-extractionsubtype">list</a> below,|
 ||labels|[string]|It has a list of labels,|
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
 ||canonicalName|string|a canonical name,|
-||groundings|[<a href="#user-content-Groundings">Groundings</a>]|a list of groundings(es),|
-||provenance|[<a href="#user-content-Provenance">Provenance</a>]|a set of provenance values,|
-||*trigger*|<a href="#user-content-Trigger">Trigger</a>|a trigger,|
-||*states*|[<a href="#user-content-State">State</a>]|and a set of states.|
-||*arguments*|[<a href="#user-content-Argument">Argument</a>]|and a list of arguments.|
+||groundings|[<a href="#user-content-groundings">Groundings</a>]|a list of groundings(es),|
+||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values,|
+||*trigger*|<a href="#user-content-trigger">Trigger</a>|a trigger,|
+||*states*|[<a href="#user-content-state">State</a>]|and a set of states.|
+||*arguments*|[<a href="#user-content-argument">Argument</a>]|and a list of arguments.|
 |<a id="Groundings">Groundings</a>|@type|"Groundings"|A groundings is typed.|
 ||name|string|It has a name such as "un", "wdi", or "fao"|
-||values|[<a href="#user-content-Grounding">Grounding</a>]|and a list of grounding values.|
+||values|[<a href="#user-content-grounding">Grounding</a>]|and a list of grounding values.|
 |<a id="Grounding">Grounding</a>|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
 ||value|string|and a matching value.|
 |<a id="Provenance">Provenance</a>|@type|"Provenance"|A "provenance" is typed.|
-||document|{@id(<a href="#user-content-Document">Document</a>)}|It has a document ID referring to a Document,|
-||documentCharPositions|<a href="#user-content-Interval">Interval</a>|an interval for characters within the document,|
-||sentence|{@id(<a href="#user-content-Sentence">Sentence</a>)}|a sentence ID referring to a Sentence,|
-||sentenceWordPositions|<a href="#user-content-Interval">Interval</a>|and an interval for words within the sentence.|
+||document|{@id(<a href="#user-content-document">Document</a>)}|It has a document ID referring to a Document,|
+||documentCharPositions|<a href="#user-content-interval">Interval</a>|an interval for characters within the document,|
+||sentence|{@id(<a href="#user-content-sentence">Sentence</a>)}|a sentence ID referring to a Sentence,|
+||sentenceWordPositions|<a href="#user-content-interval">Interval</a>|and an interval for words within the sentence.|
 |<a id="Interval">Interval</a>|@type|"Interval"|An interval is typed.|
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
 |<a id="State">State</a>|@type|"State"|A state is typed.|
-||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, **HEDGE**, **NEGATION**, **PROP**, or **LocationExp**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
+||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, **HEDGE**, **NEGATION**, **PROP**, or **LocationExp**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#user-content-statetype">details</a> below.| 
 ||text|string|a text,|
-||**value**|value_type|a value of type <a href="#ValueType">detailed</a> below,
-||provenance|[<a href="#user-content-Provenance">Provenance</a>]|a set of provenance values, currently unused,|
-||modifiers|[<a href="#user-content-Modifier">Modifier]|and a set of modifiers.|
+||**value**|value_type|a value of type <a href="#user-content-valuetype">detailed</a> below,
+||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values, currently unused,|
+||modifiers|[<a href="#user-content-modifier">Modifier]|and a set of modifiers.|
 |<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
 ||text|string|It has a text,|
-||provenance|[<a href="#user-content-Provenance">Provenance</a>]|a set of provenance values, currently unused,|
+||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values, currently unused,|
 ||intercept|double|an intercept,|
 ||mu|double|a mu,|
 ||sigma|double|and a sigma.|
 |<a id="Trigger">Trigger</a>|@type|"Trigger"|A trigger is typed.|
 ||text|string|It has a text|
 ||text|string|Head word of the trigger.|
-||provenance|[<a href="#user-content-Provenance">Provenance</a>]|and a set of provenance values.|
+||provenance|[<a href="#user-content-provenance">Provenance</a>]|and a set of provenance values.|
 |<a id="Argument">Argument</a>|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
-||value|{@id(<a href="#user-content-Extraction">Extraction</a>)}|and an ID referring to the extraction.|
+||value|{@id(<a href="#user-content-extraction">Extraction</a>)}|and an ID referring to the extraction.|
 |**<a id="TimeExpression">TimeExpression</a>**|@type|"TimeExpression"|A time expression is typed|
 ||@id|IRI|and provided with an ID.|
 ||startOffset|integer|It has a starting, zero-based character offset into the sentence text,|
 ||endOffset|integer|and an ending, exclusive character offset,|
 ||text|string|along with the actual text determined by the offsets,|
-||intervals|[<a href="#user-content-TimeInterval">TimeInterval</a>]|and a list of time intervals.|
+||intervals|[<a href="#user-content-timeinterval">TimeInterval</a>]|and a list of time intervals.|
 |**<a id="TimeInterval">TimeInterval</a>**|@type|"TimeInterval"|A time interval is typed|
 ||@id|IRI|and provided with an ID.|
 ||start|string|It starts (in ISO-8601 format),|
@@ -144,8 +144,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |INC||Indicates that the Concept has been increased.|
 |DEC||Indicates that the Concept has been increased.|
 |QUANT||The gradable adjective associated with the Concept.|
-|**TIMEX**|{@id(<a href="#user-content-TimeExpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
-|**LocationExp**|{@id(<a href="#user-content-GeoLocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
+|**TIMEX**|{@id(<a href="#user-content-timeexpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
+|**LocationExp**|{@id(<a href="#user-content-geolocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
 |**HEDGE**||Indicates that the Extraction has been hedged.|
 |**NEGATION**||Indicates that the Extraction has been negated.|
 |**PROP**||Indicates a property such as price, distance, weight, or volume.|
