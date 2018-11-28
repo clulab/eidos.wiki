@@ -68,7 +68,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
 |<a id="State">State</a>|@type|"State"|A state is typed.|
-||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, **HEDGE**, **NEGATION**, or **PROP**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
+||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, **HEDGE**, **NEGATION**, **PROP**, or **LocationExp**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#StateType">details</a> below.| 
 ||text|string|a text,|
 ||**value**|value_type|a value of type <a href="#ValueType">detailed</a> below,
 ||provenance|[<a href="#user-content-Provenance">Provenance</a>]|a set of provenance values, currently unused,|
@@ -144,7 +144,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |INC||Indicates that the Concept has been increased.|
 |DEC||Indicates that the Concept has been increased.|
 |QUANT||The gradable adjective associated with the Concept.|
-|**TIMEX**|{@id(<a href="#user-content-Extraction">TimeExpression</a>)}|This is an ID referring to a time expression.|
+|**TIMEX**|{@id(<a href="#user-content-TimeExpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
+|**LocationExp**|{@id(<a href="#user-content-GeoLocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
 |**HEDGE**||Indicates that the Extraction has been hedged.|
 |**NEGATION**||Indicates that the Extraction has been negated.|
 |**PROP**||Indicates a property such as price, distance, weight, or volume.|
