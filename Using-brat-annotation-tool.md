@@ -3,6 +3,7 @@ Currently the brat annotation tool only displays entities and it is geared for a
 ### Install brat
 - download (`http://brat.nlplab.org/index.html`)
 - setup with instructions here: `http://brat.nlplab.org/installation.html`
+- set a username (like `becky`) and a lame password (like `wm`, what you type is shown!)
 
 ### Configure brat:
 - replace `annotation.conf` with:
