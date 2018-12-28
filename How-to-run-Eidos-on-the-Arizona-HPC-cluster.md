@@ -58,6 +58,62 @@ sbt assembly
 scp target/scala-2.12/eidos-assembly-EIDOSVER.jar NETID@filexfer.hpc.arizona.edu:.
 ```
 
+## Organize the files to be processed into batches on ocelote
 
+Let's assume that you have two batches to be processed, for simplicity (of course, in a real use case, the number of batches will be larger). Create input and output directories for each batch, in the `/extra` partition, which gives you up to 200GB:
 
+```
+cd /extra/NETID
+mkdir eidos
+cd eidos
+mkdir in.1 in.2 out.1 out.2
+```
+
+In the above, partition _i_ corresponds to the directory `in.`_i_. The output JSON files created for partition _i_ will be saved in the directory `out.`_i_. Then, of course, copy all your files to processed in the corresponding `in.*` directory.
+
+## Prepare the PBS script
+
+Create an `eidos.pbs` file that has the following content (make sure to replace the variables with actual values!):
+
+```
+#!/bin/bash
+### Script to run Eidos on files contained in one directory and
+###   save the JSON outputs in another directory
+### Job name
+#PBS -N eidos
+### Specify email address to use for notification (optional).
+#PBS -M NETID@email.arizona.edu
+### Request email when job ends
+#PBS -m bea
+### Specify the PI group found with va command
+#PBS -W group_list=msurdeanu
+### Set the queue to submit this job. (Use windfall for non critical jobs, or msurdeanu for critical ones)
+#PBS -q windfall
+### Set the number of nodes and cpus that will be used
+#PBS -l select=1:ncpus=4:mem=16gb:pcmem=6gb
+### Not using all processors in node, so allow others to share it
+#PBS -l place=pack:shared
+### Specify "wallclock time" required for this job, hhh:mm:ss
+#PBS -l walltime=00:10:0
+### Specify total cpu time required for this job, hhh:mm:ss
+### total cputime = walltime * ncpus
+#PBS -l cput=00:40:0
+
+### Set directory for execution to the directory where you ran qsub.
+### This way, the script will work for multiple projects in different
+### directories as long as the files are named the same way.
+cd $PBS_O_WORKDIR
+### Profile job
+echo Running on host `hostname`
+echo Working directory is `pwd`
+echo Worker id is $PBS_ARRAY_INDEX
+
+### The actual job
+echo Time before starting the job is `date`
+export WID=$PBS_ARRAY_INDEX
+scala -J-Xmx16g -cp HDIR/eidos-assembly-EIDOSVER.jar org.clulab.wm.eidos.apps.ExtractFromDirectory /extra/NETID/eidos/in.$WID /extra/NETID/eidos/out.$WID
+echo Time after ending the job is `date`
+```
+
+In the above, you may want to adjust `ncpus` to increase/decrease the amount of parallelism within an individual worker, `walltime` (and `cput`) if a worker is expected to take more than 10 minutes, and the RAM allocated to Eidos in the `mem` variable as well as the scala command line.
 
