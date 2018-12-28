@@ -117,3 +117,30 @@ echo Time after ending the job is `date`
 
 In the above, you may want to adjust `ncpus` to increase/decrease the amount of parallelism within an individual worker, `walltime` (and `cput`) if a worker is expected to take more than 10 minutes, and the RAM allocated to Eidos in the `mem` variable as well as the scala command line.
 
+## Run and monitor the jobs
+
+Continuing with the assumption that you want to start two workers, use:
+```
+cd ~
+qsub -J 1-2 eidos.pbs
+```
+
+If you have _N_ workers, use `qsub -J 1-`_N_ instead.
+
+Note that after each worker starts, you will receive an email with content similar to this:
+```
+PBS Job Id: 1723032[].head1.cm.cluster
+Job Name:   eidos
+Begun execution
+```
+
+After a worker completes execution, you will receive another email with content similar to this:
+```
+PBS Job Id: 1723032[].head1.cm.cluster
+Job Name:   eidos
+Execution terminated
+Exit_status=0
+```
+
+The log files for each worker are saved in your home directory. For example, worker 1 in the above job will generate two files: `eidos.e1723032.1` and `eidos.o1723032.1`, where the former is `stderr` and the latter is `stdout`.
+
