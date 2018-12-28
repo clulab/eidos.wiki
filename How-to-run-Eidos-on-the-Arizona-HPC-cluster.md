@@ -50,7 +50,7 @@ source ~/.bash_profile
 scala -version
 ```
 
-## Transfer the Eidos fat jar to ocelote
+## Build and transfer the Eidos fat jar to ocelote
 
 On your work machine, in the `eidos` directory:
 ```
