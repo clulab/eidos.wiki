@@ -117,6 +117,10 @@ echo Time after ending the job is `date`
 
 In the above, you may want to adjust `ncpus` to increase/decrease the amount of parallelism within an individual worker, `walltime` (and `cput`) if a worker is expected to take more than 10 minutes, and the RAM allocated to Eidos in the `mem` variable as well as the scala command line.
 
+Just FYI, for more help on PBS configuration, see this page: https://docs.hpc.arizona.edu/display/UAHPC/Script+Examples
+
+Also, this page generates custom `.pbs` files: https://jobbuilder.hpc.arizona.edu/
+
 ## Run and monitor the jobs
 
 Continuing with the assumption that you want to start two workers, use:
@@ -143,4 +147,3 @@ Exit_status=0
 ```
 
 The log files for each worker are saved in your home directory. For example, worker 1 in the above job will generate two files: `eidos.e1723032.1` and `eidos.o1723032.1`, where the former is `stderr` and the latter is `stdout`.
-
