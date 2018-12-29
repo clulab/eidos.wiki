@@ -93,6 +93,8 @@ Create an `eidos.pbs` file that has the following content (make sure to replace 
 #PBS -q windfall
 ### Set the number of nodes and cpus that will be used
 #PBS -l select=1:ncpus=4:mem=16gb:pcmem=6gb
+### Per process virtual memory. pvmem = mem + pcmem
+#PBS –l pvmem=24gb
 ### Not using all processors in node, so allow others to share it
 #PBS -l place=pack:shared
 ### Specify "wallclock time" required for this job, hhh:mm:ss
@@ -113,7 +115,7 @@ echo Worker id is $PBS_ARRAY_INDEX
 ### The actual job
 echo Time before starting the job is `date`
 export WID=$PBS_ARRAY_INDEX
-scala -J-Xmx16g -cp HDIR/eidos-assembly-EIDOSVER.jar org.clulab.wm.eidos.apps.ExtractFromDirectory /extra/NETID/eidos/in.$WID /extra/NETID/eidos/out.$WID
+java -J-Xmx16g -cp HDIR/eidos-assembly-EIDOSVER.jar org.clulab.wm.eidos.apps.ExtractFromDirectory /extra/NETID/eidos/in.$WID /extra/NETID/eidos/out.$WID
 echo Time after ending the job is `date`
 ```
 
