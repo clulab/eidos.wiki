@@ -21,7 +21,9 @@ ssh NETID@hpc.arizona.edu
 ocelote
 ```
 
-## Install scala in your home directory on ocelote
+## OPTIONAL: Install scala in your home directory on ocelote
+
+**Note**: this is step is not needed to run Eidos, since the fat jar includes scala as well. However, just in case somebody needs scala on ocelote, we are leaving these instructions here.
 
 Download scala from here: https://www.scala-lang.org/download/all.html
 
