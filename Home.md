@@ -20,4 +20,3 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Unit-Test-Protocol](./Unit-Test-Protocol) details the testing procedure for Eidos developers.
 
-  [JSON LD Obsolete](./JSON-LD---Obsolete) documents a now deprecated version of the output format.
