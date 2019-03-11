@@ -12,9 +12,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||title|string|It has a title,|
 ||text|string|some text,|
 ||location|string|a human-interpretable indication of where the text was found,|
-||**dct**|**<a href="#user-content-dct">DCT</a>**|a document creation time,|
+||dct|<a href="#user-content-dct">DCT</a>|a document creation time,|
 ||sentences|[<a href="#user-content-sentence">Sentence</a>]|and a list of sentences.|
-|**<a id="DCT">DCT</a>**|@type|"DCT"|A document creation time is typed|
+|<a id="DCT">DCT</a>|@type|"DCT"|A document creation time is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text.|
 ||start|string|It starts (in ISO-8601 format)|
@@ -24,8 +24,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||text|string|It has a text,|
 ||words|[<a href="#user-content-word">Word</a>]|a list of words,|
 ||dependencies|[<a href="#user-content-dependency">Dependency</a>]|a set of universal enhanced dependencies,|
-||**timexes**|**[<a href="#user-content-timeexpression">TimeExpression</a>]**|a list of time expressions,|
-||**geolocs**|**[<a href="#user-content-geolocation">GeoLocation</a>]**|and a list of geographic location records.|
+||timexes|[<a href="#user-content-timeexpression">TimeExpression</a>]|a list of time expressions,|
+||geolocs|[<a href="#user-content-geolocation">GeoLocation</a>]|and a list of geographic location records.|
 |<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
@@ -35,7 +35,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||endOffset|integer|an exclusive, 0-based index of the last letter of the word,|
 ||lemma|string|a lemma,|
 ||chunk|string|a chunk,|
-||**norm**|string|and a norm, including "B-TIME" or "I-TIME"|
+||norm|string|and a norm, including "B-TIME" or "I-TIME"|
 |<a id="Dependency">Dependency</a>|@type|"Dependency"|A dependency is typed.|
 ||source|{@id(<a href="#user-content-Word">Word</a>)}|It has a source ID referring to a Word,|
 ||destination|{@id(<a href="#user-content-word">Word</a>)}|a destination ID referring to a Word,|
@@ -68,9 +68,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
 |<a id="State">State</a>|@type|"State"|A state is typed.|
-||type|string|It has an Eidos type such as INC, DEC, QUANT, **TIMEX**, **HEDGE**, **NEGATION**, **PROP**, or **LocationExp**, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#user-content-statetype">details</a> below.| 
+||type|string|It has an Eidos type such as INC, DEC, QUANT, TIMEX, HEDGE, NEGATION, PROP, or LocationExp, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#user-content-statetype">details</a> below.| 
 ||text|string|a text,|
-||**value**|value_type|a value of type <a href="#user-content-valuetype">detailed</a> below,
+||value|value_type|a value of type <a href="#user-content-valuetype">detailed</a> below,
 ||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values, currently unused,|
 ||modifiers|[<a href="#user-content-modifier">Modifier]|and a set of modifiers.|
 |<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
@@ -86,18 +86,18 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="Argument">Argument</a>|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
 ||value|{@id(<a href="#user-content-extraction">Extraction</a>)}|and an ID referring to the extraction.|
-|**<a id="TimeExpression">TimeExpression</a>**|@type|"TimeExpression"|A time expression is typed|
+|<a id="TimeExpression">TimeExpression</a>|@type|"TimeExpression"|A time expression is typed|
 ||@id|IRI|and provided with an ID.|
 ||startOffset|integer|It has a starting, zero-based character offset into the sentence text,|
 ||endOffset|integer|and an ending, exclusive character offset,|
 ||text|string|along with the actual text determined by the offsets,|
 ||intervals|[<a href="#user-content-timeinterval">TimeInterval</a>]|and a list of time intervals.|
-|**<a id="TimeInterval">TimeInterval</a>**|@type|"TimeInterval"|A time interval is typed|
+|<a id="TimeInterval">TimeInterval</a>|@type|"TimeInterval"|A time interval is typed|
 ||@id|IRI|and provided with an ID.|
 ||start|string|It starts (in ISO-8601 format),|
 ||end|string|it ends (in ISO-8601 format),|
 ||duration|integer|and it lasts for a number of seconds.|
-|**<a id="GeoLocation">GeoLocation</a>**|@type|"GeoLocation"|A geographic location record is typed|
+|<a id="GeoLocation">GeoLocation</a>|@type|"GeoLocation"|A geographic location record is typed|
 ||@id|IRI|and provided with an ID.|
 ||startOffset|integer|It has a starting, zero-based character offset into the sentence text,|
 ||endOffset|integer|and an ending, exclusive character offset,|
@@ -144,11 +144,11 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |INC||Indicates that the Concept has been increased.|
 |DEC||Indicates that the Concept has been increased.|
 |QUANT||The gradable adjective associated with the Concept.|
-|**TIMEX**|{@id(<a href="#user-content-timeexpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
-|**LocationExp**|{@id(<a href="#user-content-geolocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
-|**HEDGE**||Indicates that the Extraction has been hedged.|
-|**NEGATION**||Indicates that the Extraction has been negated.|
-|**PROP**||Indicates a property such as price, distance, weight, or volume.|
+|TIMEX|{@id(<a href="#user-content-timeexpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
+|LocationExp|{@id(<a href="#user-content-geolocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
+|HEDGE||Indicates that the Extraction has been hedged.|
+|NEGATION||Indicates that the Extraction has been negated.|
+|PROP||Indicates a property such as price, distance, weight, or volume.|
 |polarity||Negative when it is explicitly indicated that the Event did not occur. All other Events are Positive.|
 |modality||Asserted when the author or speaker makes reference to it as though it were a real occurrence. All other Events are Other.|
 |genericity||Specific if it is a singular occurrence at a particular place and time, or a finite set of such occurrences. All other Events are Generic.|
