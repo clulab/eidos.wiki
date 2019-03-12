@@ -80,8 +80,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||mu|double|a mu,|
 ||sigma|double|and a sigma.|
 |<a id="Trigger">Trigger</a>|@type|"Trigger"|A trigger is typed.|
-||text|string|It has a text|
-||text|string|Head word of the trigger.|
+||text|string|It has a text for the head word|
 ||provenance|[<a href="#user-content-provenance">Provenance</a>]|and a set of provenance values.|
 |<a id="Argument">Argument</a>|@type|"Argument"|An argument is typed.|
 ||type|string|It has a description of type from the table below,|
