@@ -75,7 +75,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||modifiers|[<a href="#user-content-modifier">Modifier]|and a set of modifiers.|
 |<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
 ||text|string|It has a text,|
-||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values, currently unused,|
+||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values,|
 ||intercept|double|an intercept,|
 ||mu|double|a mu,|
 ||sigma|double|and a sigma.|
