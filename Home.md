@@ -18,7 +18,7 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
   
   [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
 
-  [Mentions, Arguments, Attachments, & Quantifiers](./Mentions,-Arguments,-Attachments,-&-Quantifiers) explains how these classes are related to each other.
+  [Anatomy of Mentions](./Anatomy-of-Mentions) explains the class hierarchy and fields of Mentions and how they are converted into the JSON-LD representation.
 
 * Behind the scenes
 
