@@ -106,10 +106,10 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="ExtractionType">Extraction type</a>|<a id="ExtractionSubtype">Extraction subtype</a>|Argument type|Notes|
 |---|---|---|---|
 |"concept"|||This is just something being there.|
-||"entity"|none||
-||"event"|actor||
-|||place||
-|||time||
+||"entity"|||
+||"event"|"actor"||
+|||"place"||
+|||"time"||
 |"relation"|||Link between concepts|
 ||"causation"||This is a directed relation.|
 |||"source"|This source may appear multiple times.|
