@@ -14,7 +14,9 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [JSON-LD](./JSON-LD) describes in detail the main output format that is used for import by modelers.
   
-  [ScalaDoc](https://clulab.github.io/eidos) hosts the automatically generated Scala/Java documentation for the system.
+  [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
+
+  [Mentions, Arguments, Attachments, & Quantifiers](./Mentions,-Arguments,-Attachments,-&-Quantifiers) explains how these classes are related to each other.
 
 * Behind the scenes
 
