@@ -1,5 +1,7 @@
 Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief descriptions and links to other wiki pages, source code files, and a minimal Eidos website.
 
+## Table of Contents
+
 * Top-level description
 
   [Brief Description of World Modelers Readers](./Brief-Description-of-World-Modelers-Readers) describes Eidos and other readers from a high level.
