@@ -141,7 +141,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="StateType">State type</a>|<a id="ValueType">Value type</a>|Notes|
 |---|---|---|
 |INC||Indicates that the Concept has been increased.|
-|DEC||Indicates that the Concept has been increased.|
+|DEC||Indicates that the Concept has been decreased.|
 |QUANT||The gradable adjective associated with the Concept.|
 |TIMEX|{@id(<a href="#user-content-timeexpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
 |LocationExp|{@id(<a href="#user-content-geolocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
