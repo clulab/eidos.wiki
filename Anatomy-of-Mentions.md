@@ -69,15 +69,13 @@
 </table>
 
 Both trigger and arguments must be provided at object construction time as they are essential
-to the identity of the mention.  
+to the identity of the mention.  All mentions support attachments.  They can be added and removed
+later via the `newWithAttachment` and `newWithoutAttachment` methods.  However, as the names imply,
+new objects are created and references to their older versions will not be forwarded.
 
 *The CrossSentenceMention includes an anchor and neighbor at construction.
 
 ## Attachments
-
-All mentions support attachments.  They can be added and removed later via the `newWithAttachment`
-and `newWithoutAttachment` methods.  However, as the names imply, new objects are created and
-references to their older versions will not be forwarded.
 
 <table>
   <tr>
