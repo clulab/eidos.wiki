@@ -6,12 +6,12 @@
     <th colspan=3>JSON-LD</th>
   </tr>
   <tr>
-    <th colspan=4></th>
+    <th colspan=4>Mention</th>
     <th colspan=2>Extraction</th>
     <th>Argument</th>
   </tr>
   <tr>
-    <th>Mention Class</th>
+    <th>Class</th>
     <th>Trigger</th>
     <th>Arguments</th>
     <th>Label</th>
