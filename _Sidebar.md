@@ -7,7 +7,7 @@
 * Low-level description
   * [JSON-LD](./JSON-LD)
   * [Scaladoc](./Scaladoc)
-  * [Mentions, Arguments, Attachments, & Quantifiers](./Mentions,-Arguments,-Attachments,-&-Quantifiers)
+  * [Anatomy of Mentions](./Anatomy-of-Mentions)
 * Behind the scenes
   * [Unit-Test-Protocol](./Unit-Test-Protocol)
   * [How to run Eidos on the Arizona HPC cluster](./How-to-run-Eidos-on-the-Arizona-HPC-cluster)
