@@ -89,35 +89,35 @@ new objects are created and references to their older versions will not be forwa
     <th>Category</th>
     <th>Label</th>
     <th>State type</th>
-    <th>Argument</th>
+    <th>Optional Argument</th>
   </tr>
   <tr>
     <td>Quantification</td>
     <td>Triggered</td>
     <td>Quantification</td>
     <td>QUANT</td>
-    <td>adverb</td>
+    <td>"adverb"</td>
   </tr>
   <tr>
     <td>Property</td>
     <td>Triggered</td>
     <td>Property</td>
     <td>PROP</td>
-    <td>quantifier</td>
+    <td>"quantifier"</td>
   </tr>
   <tr>
     <td>Increase</td>
     <td>Triggered</td>
     <td>Increase</td>
     <td>INC</td>
-    <td>quantifier // these are modifiers</td>
+    <td>"quantifier"</td>
   </tr>
   <tr>
     <td>Decrease</td>
     <td>Triggered</td>
     <td>Decrease</td>
     <td>DEC</td>
-    <td>quantifier</td>
+    <td>"quantifier"</td>
   </tr>
   <tr>
     <td>Hedging</td>
@@ -157,6 +157,5 @@ new objects are created and references to their older versions will not be forwa
 </table>
 
 A category of Triggered implies both a trigger and quantifications in Scala.  The context category involves neither.
-Attachments are called State in JSON-LD and an attachment's quantifier is called a Modifier.
-
-## Quantifiers
+Attachments are called State in JSON-LD and an attachment's quantifier is called a Modifier.  An argument can optionally
+be converted to an attachment using the string key from the last column.
