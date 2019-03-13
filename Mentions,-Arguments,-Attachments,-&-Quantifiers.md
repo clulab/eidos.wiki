@@ -18,32 +18,32 @@
     <td>TextBoundMention</td>
     <td>false</td>
     <td>false</td>
-    <td></td>
-    <td></td>
+    <td>concept</td>
+    <td>entity</td>
     <td></td>
   </tr>
   <tr>
     <td>EventMention</td>
     <td>true</td>
     <td>true</td>
-    <td></td>
-    <td></td>
+    <td>relation</td>
+    <td>causation<br>correlation</td>
     <td></td>
   </tr>
   <tr>
     <td>RelationMention</td>
     <td>false</td>
     <td>true</td>
-    <td></td>
-    <td></td>
+    <td>-</td>
+    <td>-</td>
     <td></td>
   </tr>
   <tr>
     <td>CrossSentenceMention</td>
     <td>false</td>
     <td>true</td>
-    <td></td>
-    <td></td>
+    <td>relation</td>
+    <td>coreference</td>
     <td>Includes anchor and neighbor at construction</td>
   </tr>
   <tr>
