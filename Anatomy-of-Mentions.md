@@ -79,4 +79,86 @@ All mentions support attachments.  They can be added and removed later via the `
 and `newWithoutAttachment` methods.  However, as the names imply, new objects are created and
 references to their older versions will not be forwarded.
 
+<table>
+  <tr>
+    <th colspan=2>Scala</th>
+    <th>JSON</th>
+    <th>JSON-LD</th>
+    <th></th>
+  </tr>
+  <tr>
+    <th>Class</th>
+    <th>Category</th>
+    <th>Label</th>
+    <th>State type</th>
+    <th>Argument</th>
+  </tr>
+  <tr>
+    <td>Quantification</td>
+    <td>Triggered</td>
+    <td>Quantification</td>
+    <td>QUANT</td>
+    <td>adverb</td>
+  </tr>
+  <tr>
+    <td>Property</td>
+    <td>Triggered</td>
+    <td>Property</td>
+    <td>PROP</td>
+    <td>quantifier</td>
+  </tr>
+  <tr>
+    <td>Increase</td>
+    <td>Triggered</td>
+    <td>Increase</td>
+    <td>INC</td>
+    <td>quantifier // these are modifiers</td>
+  </tr>
+  <tr>
+    <td>Decrease</td>
+    <td>Triggered</td>
+    <td>Decrease</td>
+    <td>DEC</td>
+    <td>quantifier</td>
+  </tr>
+  <tr>
+    <td>Hedging</td>
+    <td>Triggered</td>
+    <td>Hedging</td>
+    <td>HEDGE</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Negation</td>
+    <td>Triggered</td>
+    <td>Negation</td>
+    <td>NEGATION</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Time</td>
+    <td>Context</td>
+    <td>Time</td>
+    <td>TIMEX</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Location</td>
+    <td>Context</td>
+    <td>Location</td>
+    <td>LocationExp</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>DCTime</td>
+    <td>Context</td>
+    <td>Time</td>
+    <td>TIMEX</td>
+    <td>-</td>
+  </tr>
+</table>
+
+A category of Triggered implies both a trigger and quantifications in Scala.  The context category involves neither.
+Attachments are called State in JSON-LD and an attachment's quantifier is called a Modifier.
+
 ## Quantifiers
