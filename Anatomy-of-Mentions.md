@@ -31,11 +31,20 @@
   <tr>
     <td>Event</td>
     <td>TextBound</td>
-    <td>true</td>
-    <td>-</td>
+    <td>cause<br>effect</td>
+    <td>Causal</td>
     <td>relation</td>
-    <td>causation<br>correlation</td>
-    <td></td>
+    <td>causation</td>
+    <td>source<br>destination</td>
+  </tr>
+  <tr>
+    <td>Event</td>
+    <td>TextBound</td>
+    <td>cause<br>effect</td>
+    <td>Correlation</td>
+    <td>relation</td>
+    <td>correlation</td>
+    <td>argument<br>argument</td>
   </tr>
   <tr>
     <td>Relation</td>
@@ -44,16 +53,16 @@
     <td>N/A</td>
     <td>-</td>
     <td>-</td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr>
     <td>CrossSentence*</td>
     <td>-</td>
-    <td>true</td>
+    <td>cause<br>effect</td>
     <td>Coreference</td>
     <td>relation</td>
     <td>coreference</td>
-    <td></td>
+    <td>anchor<br>reference</td>
   </tr>
   <tr>
   </tr>
