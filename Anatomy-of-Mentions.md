@@ -2,58 +2,67 @@
 
 <table>
   <tr>
-    <th colspan=3>Scala</th>
-    <th colspan=2>JSON-LD</th>
-    <th></th>
+    <th colspan=4>Scala</th>
+    <th colspan=3>JSON-LD</th>
+  </tr>
+  <tr>
+    <th colspan=4></th>
+    <th colspan=2>Extraction</th>
+    <th>Argument</th>
   </tr>
   <tr>
     <th>Class</th>
     <th>Trigger</th>
     <th>Arguments</th>
+    <th>Label</th>
     <th>Type</th>
     <th>Subtype</th>
-    <th>Notes</th>
+    <th>Type</th>
   </tr>
   <tr>
     <td>TextBoundMention</td>
-    <td>false</td>
-    <td>false</td>
+    <td>-</td>
+    <td>-</td>
+    <td>N/A</td>
     <td>concept</td>
     <td>entity</td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr>
     <td>EventMention</td>
+    <td>TextBoundMention</td>
     <td>true</td>
-    <td>true</td>
+    <td>-</td>
     <td>relation</td>
     <td>causation<br>correlation</td>
     <td></td>
   </tr>
   <tr>
     <td>RelationMention</td>
-    <td>false</td>
+    <td>-</td>
     <td>true</td>
+    <td>N/A</td>
     <td>-</td>
     <td>-</td>
     <td></td>
   </tr>
   <tr>
-    <td>CrossSentenceMention</td>
-    <td>false</td>
+    <td>CrossSentenceMention*</td>
+    <td>-</td>
     <td>true</td>
+    <td>Coreference</td>
     <td>relation</td>
     <td>coreference</td>
-    <td>Includes anchor and neighbor at construction</td>
+    <td></td>
   </tr>
   <tr>
   </tr>
 </table>
 
-
-
 Both trigger and arguments must be provided at object construction time as they are essential
 to the identity of the mention.  
+
+*The CrossSentenceMention includes an anchor and neighbor at construction.
 
 ## Attachments
 
