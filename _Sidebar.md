@@ -1,7 +1,7 @@
 # Table of Contents
 * High-level description
   * [Brief Description of World Modelers Readers](./Brief-Description-of-World-Modelers-Readers)
-* Medium-level description
+* Mid-level description
   * [README](https://github.com/clulab/eidos)
   * [API output examples](./API-output-examples)
 * Low-level description
