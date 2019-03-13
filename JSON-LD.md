@@ -71,7 +71,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||type|string|It has an Eidos type such as INC, DEC, QUANT, TIMEX, HEDGE, NEGATION, PROP, or LocationExp, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#user-content-statetype">details</a> below.| 
 ||text|string|a text,|
 ||value|value_type|a value of type <a href="#user-content-valuetype">detailed</a> below,
-||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values, currently unused,|
+||provenance|**[<a href="#user-content-provenance">Provenance</a>]**|a set of provenance values,|
 ||modifiers|[<a href="#user-content-modifier">Modifier]|and a set of modifiers.|
 |<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
 ||text|string|It has a text,|
