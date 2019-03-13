@@ -11,7 +11,7 @@
     <th>Argument</th>
   </tr>
   <tr>
-    <th>Class</th>
+    <th>Mention Class</th>
     <th>Trigger</th>
     <th>Arguments</th>
     <th>Label</th>
@@ -20,7 +20,7 @@
     <th>Type</th>
   </tr>
   <tr>
-    <td>TextBoundMention</td>
+    <td>TextBound</td>
     <td>-</td>
     <td>-</td>
     <td>N/A</td>
@@ -29,8 +29,8 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>EventMention</td>
-    <td>TextBoundMention</td>
+    <td>Event</td>
+    <td>TextBound</td>
     <td>true</td>
     <td>-</td>
     <td>relation</td>
@@ -38,7 +38,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>RelationMention</td>
+    <td>Relation</td>
     <td>-</td>
     <td>true</td>
     <td>N/A</td>
@@ -47,7 +47,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>CrossSentenceMention*</td>
+    <td>CrossSentence*</td>
     <td>-</td>
     <td>true</td>
     <td>Coreference</td>
