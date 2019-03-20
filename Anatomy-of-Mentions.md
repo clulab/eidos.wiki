@@ -158,3 +158,36 @@ new objects are created and references to their older versions will not be forwa
 A category of Triggered implies both a trigger and quantifications in Scala.  The context category involves neither.
 Attachments are called State in JSON-LD and an attachment's quantifier is called a Modifier.  An argument can optionally
 be converted to an attachment using the quoted string key shown.
+
+## Other Fields
+
+Not all fields are written to the JSON-LD files.  When objects are re-read from the files, they may not be
+identical to the original version.  This table itemizes the fields and specifies the new value that is used
+instead of the original value.
+
+<table>
+  <tr>
+    <th>Class</th>
+    <th>Field</th>
+    <th>Type</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>Mention</td>
+    <td>keep</td>
+    <td>Boolean</td>
+    <td>true</td>
+  </tr>
+  <tr>
+    <td>EventMention</td>
+    <td>paths</td>
+    <td>Map[String, Map[Mention, SynPath]]</td>
+    <td>Map.empty</td>
+  </tr>
+  <tr>
+    <td>RelationMention</td>
+    <td>paths</td>
+    <td>Map[String, Map[Mention, SynPath]]</td>
+    <td>Map.empty</td>
+  </tr>
+</table>
