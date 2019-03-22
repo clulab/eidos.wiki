@@ -159,7 +159,7 @@ A category of Triggered implies both a trigger and quantifications in Scala.  Th
 Attachments are called State in JSON-LD and an attachment's quantifier is called a Modifier.  An argument can optionally
 be converted to an attachment using the quoted string key shown.
 
-## Other Fields
+## Others
 
 Not all fields are written to the JSON-LD files.  When objects are re-read from the files, they may not be
 identical to the original version.  This table itemizes the fields and specifies the new value that is used
@@ -202,4 +202,24 @@ instead of the original value.
     <td>Map[String, Map[Mention, SynPath]]</td>
     <td>Map.empty</td>
   </tr>
+  <tr>
+    <td>EidosMention</td>
+    <td>canonicalNameParts</td>
+    <td>Array[String]</td>
+    <td>recalculated version*</td>
+  </tr>
+  <tr>
+    <td>EidosMention</td>
+    <td>grounding</td>
+    <td>Map[String, OntologyGrounding]</td>
+    <td>recalculated version*</td>
+  </tr>
 </table>
+
+*These are each a `lazy val` which cannot be initialized through the constructor.  They are typically only
+used for JSON-LD output at which time the values are calculated with the help of a `Canonicalizer` and a
+`MultiOntologyGrounding` which are part of `EidosSystem`.  Neither of these is serialized to JSON-LD.
+However, assuming that `EidosSystem` is configured the same way when it reads the JSON-LD as when it
+wrote it, the recalculated version will match the original version.  The deserializer reads Odin mentions
+and then converts them to Eidos mentions in the usual way (`EidosMention.asEidosMentions`) without attempting
+to fill in these two specialized Eidos fields. 
