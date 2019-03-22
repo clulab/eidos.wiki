@@ -1,5 +1,8 @@
 ## Mentions
 
+The mapping between what in Scala is a Mention and what in JSON-LD is an Extraction is
+detailed in the table below.
+
 <table>
   <tr>
     <th colspan=4>Scala</th>
@@ -76,6 +79,8 @@ new objects are created and references to their older versions will not be forwa
 *The CrossSentenceMention includes an anchor and neighbor at construction.
 
 ## Attachments
+
+There is a similar mapping between Scala Attribute objects and JSON-LD State.
 
 <table>
   <tr>
