@@ -173,6 +173,18 @@ instead of the original value.
     <th>Value</th>
   </tr>
   <tr>
+    <td>Sentence</td>
+    <td>syntacticTree</td>
+    <td>Option[Tree]</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Sentence</td>
+    <td>relations</td>
+    <td>Option[Array[RelationTriple]]</td>
+    <td>None</td>
+  </tr>
+  <tr>
     <td>Mention</td>
     <td>keep</td>
     <td>Boolean</td>
