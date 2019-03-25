@@ -167,8 +167,8 @@ be converted to an attachment using the quoted string key shown.
 ## Others
 
 Not all fields are written to the JSON-LD files.  When objects are re-read from the files, they may not be
-identical to the original version.  This table itemizes the fields and specifies the new value that is used
-instead of the original value.
+identical to the original version.  This table itemizes the unwritten fields and specifies the new values that
+are used instead of the originals.
 
 <table>
   <tr>
