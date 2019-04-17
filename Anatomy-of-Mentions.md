@@ -190,12 +190,6 @@ are used instead of the originals.
     <td>None</td>
   </tr>
   <tr>
-    <td>Sentence</td>
-    <td>raw</td>
-    <td>Array[String]</td>
-    <td>duplicate of words</td>
-  </tr>
-  <tr>
     <td>Mention</td>
     <td>keep</td>
     <td>Boolean</td>
