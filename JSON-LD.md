@@ -25,7 +25,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||words|[<a href="#user-content-word">Word</a>]|a list of words,|
 ||dependencies|[<a href="#user-content-dependency">Dependency</a>]|a set of universal enhanced dependencies,|
 ||timexes|[<a href="#user-content-timeexpression">TimeExpression</a>]|a list of time expressions,|
-||geolocs|[<a href="#user-content-geolocation">GeoLocation</a>]|and a list of geographic location records.|
+||geolocs|[<a href="#user-content-geolocation">GeoLocation</a>]|a list of geographic location records,|
+||**counts**|**[<a href="#user-content-count">Count</a>]**|**and a list of counts.**|
 |<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
@@ -61,9 +62,9 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||value|string|and a matching value.|
 |<a id="Provenance">Provenance</a>|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(<a href="#user-content-document">Document</a>)}|It has a document ID referring to a Document,|
-||**documentCharPositions**|[<a href="#user-content-interval">**Interval**</a>]|a set of intervals for characters within the document,|
+||documentCharPositions|[<a href="#user-content-interval">Interval</a>]|a set of intervals for characters within the document,|
 ||sentence|{@id(<a href="#user-content-sentence">Sentence</a>)}|a sentence ID referring to a Sentence,|
-||**sentenceWordPositions**|[<a href="#user-content-interval">**Interval**</a>]|and a set of intervals for words within the sentence.|
+||sentenceWordPositions|[<a href="#user-content-interval">Interval</a>]|and a set of intervals for words within the sentence.|
 |<a id="Interval">Interval</a>|@type|"Interval"|An interval is typed.|
 ||start|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the first word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the first character of the interval in the document|
 ||end|integer|For sentenceWordPositions, this is an inclusive, 1-based index of the last word of the interval in the sentence. For documentCharPositions, it is an inclusive, 0-based index of the last character of the interval in the document.|
@@ -71,7 +72,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||type|string|It has an Eidos type such as INC, DEC, QUANT, TIMEX, HEDGE, NEGATION, PROP, or LocationExp, or a BBN type such as TENSE, POLARITY, and so on.  This list is non-exhaustive.  See <a href="#user-content-statetype">details</a> below.| 
 ||text|string|a text,|
 ||value|value_type|a value of type <a href="#user-content-valuetype">detailed</a> below,
-||provenance|**[<a href="#user-content-provenance">Provenance</a>]**|a set of provenance values,|
+||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values,|
 ||modifiers|[<a href="#user-content-modifier">Modifier]|and a set of modifiers.|
 |<a id="Modifier">Modifier</a>|@type|"Modifier"|A modifier is typed.|
 ||text|string|It has a text,|
@@ -102,6 +103,11 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||endOffset|integer|and an ending, exclusive character offset,|
 ||text|string|along with the actual text determined by the offsets,|
 ||geoID|string|and a geographic identifier.|
+|**<a id="Count">Count</a>**|**@type**|**"Count"**|**A count is typed**|
+||**@id**|**IRI**|**and provided with an ID.**|
+||**value**|**double**|**It has a numeric value,**|
+||**modifier**|**"NoModifier", "Approximate", "Min", or "Max"**|**a required modifier,**|
+||**unit**|**"Absolute", "Daily", "Weekly", "Monthly", or "Percentage"**|**and a required unit.**|
 
 |<a id="ExtractionType">Extraction type</a>|<a id="ExtractionSubtype">Extraction subtype</a>|Argument type|Notes|
 |---|---|---|---|
@@ -137,12 +143,21 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||"coreference"||This is a directed relation.|
 |||"anchor"|The argument must appear only once.|
 |||"reference"|The argument must appear only once.|
+||**"migration"**||**This is an undirected relation.**|
+|||**"group"**|**Who,**|
+|||**"moveTo"**|**where to,**|
+|||**"moveFrom"**|**where from,**|
+|||**"moveThrough"**|**where through,**|
+|||**"timeStart"**|**starting when,**|
+|||**"timeEnd"**|**ending when,**|
+|||**"time"**|**and?**|
 
 |<a id="StateType">State type</a>|<a id="ValueType">Value type</a>|Notes|
 |---|---|---|
 |INC||Indicates that the Concept has been increased.|
 |DEC||Indicates that the Concept has been decreased.|
 |QUANT||The gradable adjective associated with the Concept.|
+|**COUNT**|**{@id(Count)}**|**This is an ID referring to a count.**|
 |TIMEX|{@id(<a href="#user-content-timeexpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
 |LocationExp|{@id(<a href="#user-content-geolocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
 |HEDGE||Indicates that the Extraction has been hedged.|
