@@ -91,12 +91,12 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||startOffset|integer|It has a starting, zero-based character offset into the sentence text,|
 ||endOffset|integer|and an ending, exclusive character offset,|
 ||text|string|along with the actual text determined by the offsets,|
-||intervals|[<a href="#user-content-timeinterval">TimeInterval</a>]|and a list of time intervals.|
+||intervals|[<a href="#user-content-timeinterval">TimeInterval</a>]|and a**n optional** list of **associated, concrete** time intervals.|
 |<a id="TimeInterval">TimeInterval</a>|@type|"TimeInterval"|A time interval is typed|
 ||@id|IRI|and provided with an ID.|
-||start|string|It starts (in ISO-8601 format),|
-||end|string|it ends (in ISO-8601 format),|
-||duration|integer|and it lasts for a number of seconds.|
+||start|string|It starts (in ISO-8601 format)|
+||end|string|and ends (in ISO-8601 format).|
+||**~duration~**|**~integer~**|**~and it lasts for a number of seconds.~**|
 |<a id="GeoLocation">GeoLocation</a>|@type|"GeoLocation"|A geographic location record is typed|
 ||@id|IRI|and provided with an ID.|
 ||startOffset|integer|It has a starting, zero-based character offset into the sentence text,|
