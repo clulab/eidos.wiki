@@ -9,7 +9,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||extractions|[<a href="#user-content-extraction">Extraction</a>]|and a set of mixed extractions.|
 |<a id="Document">Document</a>|@type|"Document"|A document is typed|
 ||@id|IRI|and provided an ID.|
-||title|string|It has a title,|
+||id|string|It has an ID determined by the source of the document,|
+||title|string|a title,|
 ||text|string|some text,|
 ||location|string|a human-interpretable indication of where the text was found,|
 ||dct|<a href="#user-content-dct">DCT</a>|a document creation time,|
