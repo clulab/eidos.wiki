@@ -106,7 +106,10 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||geoID|string|and a geographic identifier.|
 |**<a id="Count">Count</a>**|**@type**|**"Count"**|**A count is typed**|
 ||**@id**|**IRI**|**and provided with an ID.**|
-||**value**|**double**|**It has a numeric value,**|
+||**startOffset**|**integer**|**It has a starting, zero-based character offset into the sentence text,**|
+||**endOffset**|**integer**|**and an ending, exclusive character offset,**|
+||**text**|**string**|**along with the pertinent text between the offsets,**|
+||**value**|**double**|**and a numeric value,**|
 ||**modifier**|**"NoModifier", "Approximate", "Min", or "Max"**|**a required modifier,**|
 ||**unit**|**"Absolute", "Daily", "Weekly", "Monthly", or "Percentage"**|**and a required unit.**|
 
