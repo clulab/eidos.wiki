@@ -58,7 +58,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="Groundings">Groundings</a>|@type|"Groundings"|A groundings is typed.|
 ||name|string|It has a name such as "un", "wdi", or "fao",|
 ||<b>version</b>|<b>string</b>|<b>an indication of the ontology version used,</b>|
-||<b>versionDate</b>|<b>string</b>|<b>the date of the ontology version,</b>|
+||<b>versionDate</b>|<b>string</b>|<b>the date of the ontology version (in ISO-8601 format),</b>|
 ||values|[<a href="#user-content-grounding">Grounding</a>]|and a list of grounding values.|
 |<a id="Grounding">Grounding</a>|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
