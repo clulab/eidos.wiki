@@ -32,7 +32,7 @@ detailed in the table below.
     <td>-</td>
   </tr>
   <tr>
-    <td>Event</td>
+    <td>Event<sup>+</sup></td>
     <td>TextBound</td>
     <td>cause<br>effect</td>
     <td>Causal</td>
@@ -41,7 +41,7 @@ detailed in the table below.
     <td>source<br>destination</td>
   </tr>
   <tr>
-    <td>Event</td>
+    <td>Event<sup>+</sup></td>
     <td>TextBound</td>
     <td>cause<br>effect</td>
     <td>Correlation</td>
@@ -50,7 +50,7 @@ detailed in the table below.
     <td>argument<br>argument</td>
   </tr>
   <tr>
-    <td>Event</td>
+    <td>Event<sup>+</sup></td>
     <td>TextBound</td>
     <td>group<br>moveTo<br>moveFrom<br>moveThrough<br>timeStart<br>timeEnd<br>time</td>
     <td>HumanMigration</td>
@@ -80,6 +80,7 @@ detailed in the table below.
   </tr>
 </table>
 
+<sup>+</sup>Including the CrossSentenceEventMention that may describe an event.<br>
 *The CrossSentenceMention includes an anchor and neighbor at construction.
 
 Both trigger and arguments must be provided at object construction time as they are essential
