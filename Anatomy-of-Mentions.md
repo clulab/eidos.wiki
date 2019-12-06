@@ -50,6 +50,15 @@ detailed in the table below.
     <td>argument<br>argument</td>
   </tr>
   <tr>
+    <td>Event</td>
+    <td>TextBound</td>
+    <td>group<br>moveTo<br>moveFrom<br>moveThrough<br>timeStart<br>timeEnd<br>time</td>
+    <td>HumanMigration</td>
+    <td>relation</td>
+    <td>migration</td>
+    <td>group<br>moveTo<br>moveFrom<br>moveThrough<br>timeStart<br>timeEnd<br>time</td>
+  </tr>
+  <tr>
     <td>Relation</td>
     <td>-</td>
     <td>true</td>
