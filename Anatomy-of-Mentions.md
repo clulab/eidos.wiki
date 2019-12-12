@@ -52,11 +52,11 @@ detailed in the table below.
   <tr>
     <td>Event<sup>+</sup></td>
     <td>TextBound</td>
-    <td>group<br>moveTo<br>moveFrom<br>moveThrough<br>timeStart<br>timeEnd<br>time</td>
+    <td>group<br>groupModifier<br>moveTo<br>moveFrom<br>moveThrough<br>timeStart<br>timeEnd<br>time</td>
     <td>HumanMigration</td>
     <td>relation</td>
     <td>migration</td>
-    <td>group<br>moveTo<br>moveFrom<br>moveThrough<br>timeStart<br>timeEnd<br>time</td>
+    <td>group<br>groupModifier<br>moveTo<br>moveFrom<br>moveThrough<br>timeStart<br>timeEnd<br>time</td>
   </tr>
   <tr>
     <td>Relation</td>
