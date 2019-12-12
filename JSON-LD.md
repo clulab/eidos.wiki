@@ -151,6 +151,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |||"reference"|The argument must appear only once.|
 ||**"migration"**||**This is an undirected relation.**|
 |||**"group"**|**Who,**|
+|||**"groupModifier"**|**with modifications,**|
 |||**"moveTo"**|**where to,**|
 |||**"moveFrom"**|**where from,**|
 |||**"moveThrough"**|**where through,**|
