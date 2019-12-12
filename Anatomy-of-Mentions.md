@@ -90,7 +90,7 @@ new objects are created and references to their older versions will not be forwa
 
 ## Attachments
 
-There is a similar mapping between Scala Attribute objects and JSON-LD State.
+There is a similar mapping between Scala Attachment objects and JSON-LD State.
 
 <table>
   <tr>
@@ -167,6 +167,13 @@ There is a similar mapping between Scala Attribute objects and JSON-LD State.
     <td>-</td>
     <td>Time</td>
     <td>TIMEX</td>
+  </tr>
+  <tr>
+    <td><b>CountAttachment</b></td>
+    <td><b>Context</b></td>
+    <td><b>-</b></td>
+    <td><b>Count</b></td>
+    <td><b>COUNT</b></td>
   </tr>
 </table>
 
