@@ -23,7 +23,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 |<a id="Sentence">Sentence</a>|@type|"Sentence"|A sentence is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has the tokenized text with tokens, particularly punctuation marks, separated by spaces|
-||rawText|string|and a raw version which matches the document text.|
+||**rawText**|**string**|**and a raw version which matches the document text.**|
 ||words|[<a href="#user-content-word">Word</a>]|a list of words,|
 ||dependencies|[<a href="#user-content-dependency">Dependency</a>]|a set of universal enhanced dependencies,|
 ||timexes|[<a href="#user-content-timeexpression">TimeExpression</a>]|a list of time expressions,|
