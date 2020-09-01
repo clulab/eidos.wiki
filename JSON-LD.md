@@ -28,7 +28,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||dependencies|[<a href="#user-content-dependency">Dependency</a>]|a set of universal enhanced dependencies,|
 ||timexes|[<a href="#user-content-timeexpression">TimeExpression</a>]|a list of time expressions,|
 ||geolocs|[<a href="#user-content-geolocation">GeoLocation</a>]|a list of geographic location records,|
-||**counts**|**[<a href="#user-content-count">Count</a>]**|**and a list of counts.**|
+||**~counts~**|**~[<a href="#user-content-count">Count</a>]~**|**~and a list of counts.~**|
 |<a id="Word">Word</a>|@type|"Word"|A word is typed|
 ||@id|IRI|and provided an ID.|
 ||text|string|It has a text,|
@@ -107,14 +107,14 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||endOffset|integer|and an ending, exclusive character offset,|
 ||text|string|along with the actual text determined by the offsets,|
 ||geoID|string|and a geographic identifier.|
-|**<a id="Count">Count</a>**|**@type**|**"Count"**|**A count is typed**|
-||**@id**|**IRI**|**and provided with an ID.**|
-||**startOffset**|**integer**|**It has a starting, zero-based character offset into the sentence text,**|
-||**endOffset**|**integer**|**and an ending, exclusive character offset,**|
-||**text**|**string**|**along with the pertinent text between the offsets,**|
-||**value**|**double**|**and a numeric value,**|
-||**modifier**|**"NoModifier", "Approximate", "Min", or "Max"**|**a required modifier,**|
-||**unit**|**"Absolute", "Daily", "Weekly", "Monthly", or "Percentage"**|**and a required unit.**|
+|**~<a id="Count">Count</a>~**|**~@type~**|**~"Count"~**|**~A count is typed~**|
+||**~@id~**|**~IRI~**|**~and provided with an ID.~**|
+||**~startOffset~**|**~integer~**|**~It has a starting, zero-based character offset into the sentence text,~**|
+||**~endOffset~**|**~integer~**|**~and an ending, exclusive character offset,~**|
+||**~text~**|**~string~**|**~along with the pertinent text between the offsets,~**|
+||**~value~**|**~double~**|**~and a numeric value,~**|
+||**~modifier~**|**~"NoModifier", "Approximate", "Min", or "Max"~**|**~a required modifier,~**|
+||**~unit~**|**~"Absolute", "Daily", "Weekly", "Monthly", or "Percentage"~**|**~and a required unit.~**|
 
 |<a id="ExtractionType">Extraction type</a>|<a id="ExtractionSubtype">Extraction subtype</a>|Argument type|Notes|
 |---|---|---|---|
@@ -150,22 +150,22 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||"coreference"||This is a directed relation.|
 |||"anchor"|The argument must appear only once.|
 |||"reference"|The argument must appear only once.|
-||**"migration"**||**This is an undirected relation.**|
-|||**"group"**|**Who,**|
-|||**"groupModifier"**|**with modifications,**|
-|||**"moveTo"**|**where to,**|
-|||**"moveFrom"**|**where from,**|
-|||**"moveThrough"**|**where through,**|
-|||**"timeStart"**|**starting when,**|
-|||**"timeEnd"**|**ending when,**|
-|||**"time"**|**and?**|
+||**~"migration"~**||**~This is an undirected relation.~**|
+|||**~"group"~**|**~Who,~**|
+|||**~"groupModifier"~**|**~with modifications,~**|
+|||**~"moveTo"~**|**~where to,~**|
+|||**~"moveFrom"~**|**~where from,~**|
+|||**~"moveThrough"~**|**~where through,~**|
+|||**~"timeStart"~**|**~starting when,~**|
+|||**~"timeEnd"~**|**~ending when,~**|
+|||**~"time"~**|**~and?~**|
 
 |<a id="StateType">State type</a>|<a id="ValueType">Value type</a>|Notes|
 |---|---|---|
 |INC||Indicates that the Concept has been increased.|
 |DEC||Indicates that the Concept has been decreased.|
 |QUANT||The gradable adjective associated with the Concept.|
-|**COUNT**|**{@id(Count)}**|**This is an ID referring to a count.**|
+|**~COUNT~**|**~{@id(Count)}~**|**~This is an ID referring to a count.~**|
 |TIMEX|{@id(<a href="#user-content-timeexpression">TimeExpression</a>)}|This is an ID referring to a time expression.|
 |LocationExp|{@id(<a href="#user-content-geolocation">GeoLocation</a>)}|This is an ID referring to a geographic location.|
 |HEDGE||Indicates that the Extraction has been hedged.|
