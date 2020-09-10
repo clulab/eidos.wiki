@@ -52,6 +52,7 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||text|[string]|a text,|
 ||rule|[string]|a rule,|
 ||canonicalName|string|a canonical name,|
+||**relevance**|**float**|**a relevance value from the corresponding sentence,**|
 ||groundings|[<a href="#user-content-groundings">Groundings</a>]|a list of groundings(es),|
 ||provenance|[<a href="#user-content-provenance">Provenance</a>]|a set of provenance values,|
 ||*trigger*|<a href="#user-content-trigger">Trigger</a>|a trigger,|
