@@ -28,3 +28,5 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Using brat annotation tool](./Using-brat-annotation-tool) is similarly to the point.
 
+  [Season normalization](./Season-normalization) describes briefly the behavior of `SeasonFinder` and how to update the season database.
+
