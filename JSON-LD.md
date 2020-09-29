@@ -62,10 +62,17 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||name|string|It has a name such as "un", "wdi", or "fao",|
 ||<b>version</b>|<b>string</b>|<b>an indication of the ontology version used,</b>|
 ||<b>versionDate</b>|<b>string</b>|<b>the date of the ontology version (in ISO-8601 format),</b>|
-||values|[<a href="#user-content-grounding">Grounding</a>]|and a list of grounding values.|
+||values|[<a href="#user-content-grounding">Grounding</a>\|<a href="#user-content-predicategrounding">PredicateGrounding</a>]|and a list of grounding values.|
 |<a id="Grounding">Grounding</a>|@type|"Grounding"|A grounding is typed.|
 ||ontologyConcept|string|It has an ontology concept|
-||value|string|and a matching value.|
+||value|float|and a matching numeric value.|
+|<a id="PredicateGrounding">PredicateGrounding</a>|@type|"PredicateGrounding"|A predicate grounding is typed.|
+||theme|[<a href="#user-content-grounding">Grounding</a>]|It has groundings for a theme,|
+||themeProperties|[<a href="#user-content-grounding">Grounding</a>]|for theme properties,|
+||themeProcess|[<a href="#user-content-grounding">Grounding</a>]|for theme process,|
+||themeProcessProperties|[<a href="#user-content-grounding">Grounding</a>]|and for theme process properties.|
+||value|float|Furthermore, it has a numeric value|
+||display|string|and text for display.|
 |<a id="Provenance">Provenance</a>|@type|"Provenance"|A "provenance" is typed.|
 ||document|{@id(<a href="#user-content-document">Document</a>)}|It has a document ID referring to a Document,|
 ||documentCharPositions|[<a href="#user-content-interval">Interval</a>]|a set of intervals for characters within the document,|
