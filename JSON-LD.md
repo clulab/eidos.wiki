@@ -41,7 +41,8 @@ Note: Recent changes are indicated with **bold** text.  While many values are op
 ||chunk|string|a chunk,|
 ||norm|string|and a norm, including "B-TIME" or "I-TIME"|
 |<a id="Dependency">Dependency</a>|@type|"Dependency"|A dependency is typed.|
-||source|{@id(<a href="#user-content-Word">Word</a>)}|It has a source ID referring to a Word,|
+||<b>type</b>|<b>string</b>|<b>It belongs to one of several (sub)types,</b>|
+||source|{@id(<a href="#user-content-Word">Word</a>)}|it has a source ID referring to a Word,|
 ||destination|{@id(<a href="#user-content-word">Word</a>)}|a destination ID referring to a Word,|
 ||relation|string|and a relation.|
 |<a id="Extraction">Extraction</a>|@type|"Extraction"|An extraction is typed|
