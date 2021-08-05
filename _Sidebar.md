@@ -8,6 +8,10 @@
   * [JSON-LD](./JSON-LD)
   * [Scaladoc](./Scaladoc)
   * [Anatomy of Mentions](./Anatomy-of-Mentions)
+  * [Finders](./Finders)
+  * [Expanders](./Expanders)
+  * [Exporters](./Exporters)
+  * [Attachment Handling](./Attachment-handling)
 * Behind the scenes
   * [Unit-Test-Protocol](./Unit-Test-Protocol)
   * [How to run Eidos on the Arizona HPC cluster](./How-to-run-Eidos-on-the-Arizona-HPC-cluster)
