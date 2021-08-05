@@ -11,7 +11,10 @@
   * [Finders](./Finders)
   * [Expanders](./Expanders)
   * [Exporters](./Exporters)
-  * [Attachment Handling](./Attachment-handling)
+  * [Attachment handling](./Attachment-handling)
+* Grounding
+  * [Grounding flow](./Grounding-flow)
+  * [Grounders](./grounders)
 * Behind the scenes
   * [Unit-Test-Protocol](./Unit-Test-Protocol)
   * [How to run Eidos on the Arizona HPC cluster](./How-to-run-Eidos-on-the-Arizona-HPC-cluster)
