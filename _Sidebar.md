@@ -13,3 +13,5 @@
   * [How to run Eidos on the Arizona HPC cluster](./How-to-run-Eidos-on-the-Arizona-HPC-cluster)
   * [Using brat annotation tool](./Using-brat-annotation-tool)
   * [Season normalization](./Season-normalization)
+Other
+  * [FAQ](./FAQ)
