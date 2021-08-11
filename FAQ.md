@@ -1,6 +1,6 @@
 # How do I change the grounding?
 
-There are two ways to think of this question.  First, if you want only to select which of the existing Grounders to use when grounding, this is determined in `eidos.conf` with `ontologies.ontologies`.  The value for this key is a list of strings, where the strings correspond to the [user-provided paths to the available ontologies](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/resources/eidos.conf#L42-L48).  By including a path here, the grounder will be enabled and the corresponding groundings will be included in the output.
+There are two ways to think of this question.  First, if you want only to select which of the existing Grounders to use when grounding, this is determined in `eidos.conf` with `EidosSystem.ontologies.ontologies`.  The value for this key is a list of strings, where the strings correspond to the [user-provided paths to the available ontologies](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/resources/eidos.conf#L42-L48).  By including a path here, the grounder will be enabled and the corresponding groundings will be included in the output.
 
 On the other hand, if you want to implement a new grounder, you would extend the [`EidosOntologyGrounder`](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/EidosOntologyGrounder.scala#L22) class.  The main entry points are:
 
@@ -15,5 +15,11 @@ These are the things you should override/start with if you want to make a custom
 - [`groundPatternsThenEmbeddings`](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/EidosOntologyGrounder.scala#L83): method that first applies the regexes for the nodes, and then only if no regexes match, tries to ground using the Embeddings.   
 
 # How do I change the rules?
+
+The rules are spread through several files, all of which are imported through a master file (e.g., the [`master.yml`](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/resources/org/clulab/wm/eidos/english/grammars/master.yml) for english).  There are many ways to change rules, and at many levels:
+
+1. **I want to add or remove a trigger.** Often, when looking at new data, it appears that either we need a new trigger to get additional extractions or else an existing trigger has a different usage in a given domain and so is producing noisy extractions.  To adjust the triggers, modify [`triggers.yml`](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/resources/org/clulab/wm/eidos/english/grammars/triggers.yml).  The triggers in this file are akin to word stems, they don't include endings most of the time.  In general, the triggers are used in the grammars to specify what a word _starts with_.  There are triggers for many of the things we extract: increases and decreases (those that could serve as causal triggers too distinct from those which can't), triggers for **TODO**
+
+1. **I want to use a completely different set.**  Ok, you can point the system to a different master file in eidos.conf by setting `EidosSystem.causal.rulesPath` to the relative path to the new master in the resources.  However, please note that Eidos is _not_ a general purpose reading system, so there are several places in the code where things will really only work properly with causal relations -- e.g., assumptions about the existence of `cause` and `effect` args, etc.  So, keep that in mind.  If you want more of a blank slate, consider using this repo as a starting point: [odin-quick-start](https://github.com/marcovzla/odin-quick-start)
 
 # How can I build a minimal Eidos?
