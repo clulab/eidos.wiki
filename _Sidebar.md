@@ -12,6 +12,7 @@
   * [Expanders](./Expanders)
   * [Exporters](./Exporters)
   * [Attachment handling](./Attachment-handling)
+  * [Stateful mentions](./Stateful-mentions)
 * Grounding
   * [Grounding flow](./Grounding-flow)
   * [Grounders](./grounders)
