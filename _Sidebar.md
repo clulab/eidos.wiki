@@ -8,6 +8,7 @@
   * [JSON-LD](./JSON-LD)
   * [Scaladoc](./Scaladoc)
   * [Anatomy of Mentions](./Anatomy-of-Mentions)
+  * [Extraction flow](./Extraction-flow)
   * [Finders](./Finders)
   * [Expanders](./Expanders)
   * [Exporters](./Exporters)
