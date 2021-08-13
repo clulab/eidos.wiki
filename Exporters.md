@@ -1,6 +1,6 @@
 # Exporters
 
-One key element of any good information extraction pipeline is the ability to export the found information.  In Eidos, there are several ways to export mentions, depending on your needs.  Some of these are standalone apps, while others are implemented as [`Exporters`](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/exporters/Exporter.scala) and used within an app by being specified in `apps.conf`.  Here are some of the more useful apps/formats.
+One key element of any good information extraction pipeline is the ability to export the found information.  In Eidos, there are several ways to export mentions, depending on your needs.  Some of these are standalone apps, while others are implemented as [`Exporters`](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/exporters/Exporter.scala) and used within an app by being specified in [`apps.conf`](https://github.com/clulab/eidos/blob/master/src/main/resources/org/clulab/wm/eidos/apps/apps.conf).  Here are some of the more useful apps/formats.
 
 ## Apps
 
@@ -11,8 +11,7 @@ Other apps are plentiful and useful.  Keith has done a fantastic job adding [REA
 
 ## Exporter / formats
 
-There are several ways you can export mention information, and each has its own emphasis.  These can be selected for usage in the apps mentioned above through the [`apps.conf`]. 
- (https://github.com/clulab/eidos/blob/master/src/main/resources/org/clulab/wm/eidos/apps/apps.conf), by including them in `apps.exportAs = [...]`.
+There are several ways you can export mention information, and each has its own emphasis.  These can be selected for usage in the apps mentioned above through the [`apps.conf`](https://github.com/clulab/eidos/blob/master/src/main/resources/org/clulab/wm/eidos/apps/apps.conf), by including them in `apps.exportAs = [...]`.
 
 - [jsonld](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/exporters/JSONLDExporter.scala): the go-to export format, which is a proper serialization.  This verbose output contains _all_ the information about the mentions and the document from whence they came.
 - [serialized](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/exporters/SerializedExporter.scala): produces a binary file with the odin mentions serialized with java serialization.  This (a) doesn't include the `EidosMention`s, which carry a lot of the metadata and (b) is prone to versioning issues as the code changes frequently, so for a serialization that is more reliable you should use `jsonld`.
