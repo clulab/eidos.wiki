@@ -12,4 +12,21 @@ There are essentially two different Grounders in active use, selected [here](htt
 
 Flat grounding is way simpler than compositional grounding, but pushes the complexity to the ontology.  That is, more complex concepts must each have their own node in the ontology, and a given mention is aligned to one at a time. (In practice we return the top k as there's always some uncertainty involved in automated grounding).
 
-The grounding essentially first tries to match an ontology node regex.  If one matches, then it is considered to be a perfect match, and the node is selected.  If there are no regex matches, then the word embedding representation of the mention (the average of the embeddings for the tokens in the canonical name) is compared to all nodes (their embedding representation is similarly the average of all non-stop words in the examples and definition).  The closest node(s) is/are assigned.
+The WM flat ontology has two main "branches" -- the interventions and the main ontology.  Since the interventions were so numerous and at such a different level of granularity, the grounding algorithm first considers the main branch of the ontology, and only looks at the intervention branch if certain conditions are met.
+
+The grounding essentially: 
+1. first tries to [match a main branch ontology node regex](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/InterventionSieveGrounder.scala#L40).  If one matches, then it is considered to be a perfect match, and the node is selected.  
+1. If there are no main branch regex matches, then the word embedding representation of the mention (the average of the embeddings for the tokens in the canonical name) is [compared to all main branch nodes](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/InterventionSieveGrounder.scala#L52) (their embedding representation is similarly the average of all non-stop words in the examples and definition).
+1. Then, the grounder checks to see if the mention should also be grounded against the intervention branch.  [This currently is done through pattern matching](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/InterventionSieveGrounder.scala#L58-L59), using [these patterns](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/InterventionSieveGrounder.scala#L87) plus any included in that branch of the ontology.
+1. If allowed to match against the intervention branch, then again first the branch is checked for [node regex matches](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/InterventionSieveGrounder.scala#L60) and then [embedding matches](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/InterventionSieveGrounder.scala#L65-L67).
+1. If the algorithm didn't yet return a grounding, then [finally](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/InterventionSieveGrounder.scala#L72), all groundings are combined, sorted, and the top k are returned.
+
+## Compositional grounding
+
+Compositional grounding is a much more complicated algorithm, as the complexity burden has shifted from the ontology to the grounding process.  To understand the approach, first you should understand the compositional grounding representation.  Each is a 4-tuple, where the slots represent (in order):
+1. the **theme** of the concept
+1. any **property** of that theme
+1. the **process** that applies to or acts on the theme, if any
+1. any **property** of that process
+
+The case class that stores this representation is a [`PredicateTuple`](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/groundings/grounders/SRLCompositionalGrounder.scala#L22).  This is the primary target of the compositional grounder: given an EidosMention, return one or more PredicateTuples (which are wrapped into a [`PredicateGrounding`](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/groundings/OntologyGrounder.scala#L29) for consistency.  Note you can simplify this if desired!)
