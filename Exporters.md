@@ -1,6 +1,6 @@
 # Exporters
 
-One key element of any good information extraction pipeline is the ability to export the found information.  In Eidos, there are several ways to export mentions, depending on your needs.  Some of these are standalone apps, while others are implemented as [`Exporters`](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/exporters/Exporter.scala) and used within an app by being specified in `eidos.conf`.  Here are some of the more useful apps/formats.
+One key element of any good information extraction pipeline is the ability to export the found information.  In Eidos, there are several ways to export mentions, depending on your needs.  Some of these are standalone apps, while others are implemented as [`Exporters`](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/exporters/Exporter.scala) and used within an app by being specified in `apps.conf`.  Here are some of the more useful apps/formats.
 
 ## Apps
 
