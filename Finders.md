@@ -41,7 +41,7 @@ This enables a lightweight rule-based backoff for time and location mentions.  I
 
 ## seasons
 
-This finder initializes a [SeasonFinder](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/context/SeasonFinder.scala), which uses both lexical triggers and a [knowledge base of season starts and ends (specific to a location)](https://github.com/clulab/eidos/blob/master/src/main/resources/org/clulab/wm/eidos/english/context/seasons-db.yml) to find and normalize mentions of seasons in text.  
+This finder initializes a [SeasonFinder](https://github.com/clulab/eidos/blob/master/src/main/scala/org/clulab/wm/eidos/context/SeasonFinder.scala), which uses both lexical triggers and a [knowledge base of season starts and ends (specific to a location)](https://github.com/clulab/eidos/blob/master/src/main/resources/org/clulab/wm/eidos/english/context/seasons-db.yml) to find and normalize mentions of seasons in text.  Please see [this wiki](https://github.com/clulab/eidos/wiki/Season-normalization) for more information.
 
 ## causal
 
