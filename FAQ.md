@@ -4,10 +4,8 @@ There are two ways to think of this question.  First, if you want only to select
 
 On the other hand, if you want to implement a new grounder, you would extend the [`EidosOntologyGrounder`](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/src/main/scala/org/clulab/wm/eidos/groundings/grounders/EidosOntologyGrounder.scala#L22) class.  The main entry points are:
 
-- `groundText`: for when you're (re)grounding a string
-- `groundEidosMention`: for when you're (re)grounding an Eidos Mention
-
-TODO: when use groundText vs other
+- `groundEidosMention`: for when you're (re)grounding an Eidos Mention (almost always what we're doing)
+- `groundText`: for when you're (re)grounding a string (**NOTE**: This is _only_ used when using the [reground](https://github.com/clulab/eidos/blob/9f3c007da0096726ccb5bc5457a9fb4c93c13d40/webapp/conf/routes#L14) API endpoint through the webapp, as that's the only time we don't have an Eidos Mention.)
 
 These are the things you should override/start with if you want to make a custom implementation.  Do look through the methods available in the super class, though, as there are many things that are likely useful for you.  These include (but are not limited to):
 
