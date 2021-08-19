@@ -6,19 +6,19 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Brief Description of World Modelers Readers](./Brief-Description-of-World-Modelers-Readers) describes Eidos and other readers from a high level.
 
+  [README](https://github.com/clulab/eidos) is part of the source code and provides significant background information.  You may have to scroll down to see the contents of the document.
+
 * Mid-level description
 
-  [README](https://github.com/clulab/eidos) is part of the source code and provides significant background information.  You may have to scroll down to see the contents of the document.
+  [JSON-LD](./JSON-LD) describes in detail the main output format that is used for import by modelers.
 
   [API output examples](./API-output-examples) shows output from the code snippets that are part of the document above.
 
-* Low-level description
+  [Anatomy of Mentions](./Anatomy-of-Mentions) explains the class hierarchy and fields of Mentions and how they are converted into the JSON-LD representation.
 
-  [JSON-LD](./JSON-LD) describes in detail the main output format that is used for import by modelers.
+* Low-level description
   
   [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
-
-  [Anatomy of Mentions](./Anatomy-of-Mentions) explains the class hierarchy and fields of Mentions and how they are converted into the JSON-LD representation.
 
 * Behind the scenes
 
