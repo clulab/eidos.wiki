@@ -14,9 +14,11 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Anatomy of Mentions](./Anatomy-of-Mentions) explains the class hierarchy and fields of Mentions and how they are converted into the JSON-LD representation.
 
-  [Extraction flow](./Extraction-flow) summary
+  [Extraction flow](./Extraction-flow) gives an overview of the extraction processes.
 
-  [Grounding flow](./Grounding-flow) summary
+  [Grounding flow](./Grounding-flow) documents the two places where mentions get grounded.
+
+  [Attachment handling](./Attachment-handling) explains what attachments are and how they work.
 
   [API output examples](./API-output-examples) shows output from the code snippets that are part of the [README](https://github.com/clulab/eidos/blob/master/README.md).
 
@@ -24,17 +26,15 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
   
   [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
 
-  [Finders](./Finders) summary
+  [Finders](./Finders) details the modular components used for extraction.
 
-  [Expanders](./Expanders) summary
+  [Expanders](./Expanders) explains how mentions are expanded to include the full meaning of a cause and effect.
 
-  [Exporters](./Exporters) summary
+  [Exporters](./Exporters) documents some of the many ways of generating output.
 
-  [Attachment handling](./Attachment-handling) summary
+  [Stateful mentions](./Stateful-mentions) details the specific attachments for state.
 
-  [Stateful mentions](./Stateful-mentions) summary
-
-  [Grounders](./grounders) summary
+  [Grounders](./grounders) tells about the different grounders that are available.
    
 * Behind the scenes
 
