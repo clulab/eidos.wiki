@@ -5,19 +5,17 @@
 * Mid-level description
   * [JSON-LD](./JSON-LD)
   * [Anatomy of Mentions](./Anatomy-of-Mentions)
+  * [Extraction flow](./Extraction-flow)
+  * [Grounding flow](./Grounding-flow)
   * [API output examples](./API-output-examples)
 * Low-level description
   * [Scaladoc](./Scaladoc)
-  * Extraction
-    * [Extraction flow](./Extraction-flow)
-    * [Finders](./Finders)
-    * [Expanders](./Expanders)
+  * [Finders](./Finders)
+  * [Expanders](./Expanders)
   * [Exporters](./Exporters)
   * [Attachment handling](./Attachment-handling)
   * [Stateful mentions](./Stateful-mentions)
-  * Grounding
-    * [Grounding flow](./Grounding-flow)
-    * [Grounders](./grounders)
+  * [Grounders](./grounders)
 * Behind the scenes
   * [Unit-Test-Protocol](./Unit-Test-Protocol)
   * [How to run Eidos on the Arizona HPC cluster](./How-to-run-Eidos-on-the-Arizona-HPC-cluster)
