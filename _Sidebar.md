@@ -7,13 +7,13 @@
   * [Anatomy of Mentions](./Anatomy-of-Mentions)
   * [Extraction flow](./Extraction-flow)
   * [Grounding flow](./Grounding-flow)
+  * [Attachment handling](./Attachment-handling)
   * [API output examples](./API-output-examples)
 * Low-level description
   * [Scaladoc](./Scaladoc)
   * [Finders](./Finders)
   * [Expanders](./Expanders)
   * [Exporters](./Exporters)
-  * [Attachment handling](./Attachment-handling)
   * [Stateful mentions](./Stateful-mentions)
   * [Grounders](./grounders)
 * Behind the scenes
