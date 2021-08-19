@@ -6,7 +6,7 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Brief Description of World Modelers Readers](./Brief-Description-of-World-Modelers-Readers) describes Eidos and other readers from a high level.
 
-  [README](https://github.com/clulab/eidos) is part of the source code and provides significant background information.  You may have to scroll down to see the contents of the document.
+  [README](https://github.com/clulab/eidos/blob/master/README.md) is part of the source code and provides significant background information.  You may have to scroll down to see the contents of the document.
 
 * Mid-level description
 
@@ -14,19 +14,19 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Anatomy of Mentions](./Anatomy-of-Mentions) explains the class hierarchy and fields of Mentions and how they are converted into the JSON-LD representation.
 
-  [API output examples](./API-output-examples) shows output from the code snippets that are part of the document above.
+  [Extraction flow](./Extraction-flow) summary
+
+  [Grounding flow](./Grounding-flow) summary
+
+  [API output examples](./API-output-examples) shows output from the code snippets that are part of the [README](https://github.com/clulab/eidos/blob/master/README.md).
 
 * Low-level description
   
   [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
 
-  * Extraction
+  [Finders](./Finders) summary
 
-    [Extraction flow](./Extraction-flow) summary
-
-    [Finders](./Finders) summary
-
-    [Expanders](./Expanders) summary
+  [Expanders](./Expanders) summary
 
   [Exporters](./Exporters) summary
 
@@ -34,13 +34,8 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Stateful mentions](./Stateful-mentions) summary
 
-  * Grounding
-
-    [Grounding flow](./Grounding-flow) summary
-
-    [Grounders](./grounders) summary
+  [Grounders](./grounders) summary
    
-
 * Behind the scenes
 
   [Unit-Test-Protocol](./Unit-Test-Protocol) details the testing procedure for Eidos developers.
