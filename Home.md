@@ -24,8 +24,6 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
 * Low-level description
   
-  [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
-
   [Finders](./Finders) details the modular components used for extraction.
 
   [Expanders](./Expanders) explains how mentions are expanded to include the full meaning of a cause and effect.
@@ -36,6 +34,8 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Grounders](./grounders) tells about the different grounders that are available.
    
+  [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
+
 * Behind the scenes
 
   [Unit-Test-Protocol](./Unit-Test-Protocol) details the testing procedure for Eidos developers.
@@ -45,6 +45,8 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
   [Using brat annotation tool](./Using-brat-annotation-tool) is similarly to the point.
 
   [Season normalization](./Season-normalization) describes briefly the behavior of `SeasonFinder` and how to update the season database.
+
+  [Generating scaladocs](./Generating-scaladocs) includes instructions on how to generate the Scala documentation.
 
 * Other
 
