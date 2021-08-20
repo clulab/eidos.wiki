@@ -10,16 +10,17 @@
   * [Attachment handling](./Attachment-handling)
   * [API output examples](./API-output-examples)
 * Low-level description
-  * [Scaladoc](./Scaladoc)
   * [Finders](./Finders)
   * [Expanders](./Expanders)
   * [Exporters](./Exporters)
   * [Stateful mentions](./Stateful-mentions)
   * [Grounders](./grounders)
+  * [Scaladoc](./Scaladoc)
 * Behind the scenes
-  * [Unit-Test-Protocol](./Unit-Test-Protocol)
+  * [Unit Test Protocol](./Unit-Test-Protocol)
   * [How to run Eidos on the Arizona HPC cluster](./How-to-run-Eidos-on-the-Arizona-HPC-cluster)
   * [Using brat annotation tool](./Using-brat-annotation-tool)
   * [Season normalization](./Season-normalization)
+  * [Generating scaladocs](./Generating-scaladocs)
 * Other
   * [FAQ](./FAQ)
