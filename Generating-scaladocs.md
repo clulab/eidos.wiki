@@ -15,6 +15,9 @@ Two plugins involved (see `project/plugins.sbt`):
   - i.e., use to preview before you push!
 
 ## Publish
+
+It seems that an ssh key is now required to perform this operation.  If the plugins have difficulty checking out the gh-pages branch to ~/.sbt/ghpages/*/org.clulab/eidos, you may be missing an ssh key.  Follow the [instructions](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/about-ssh) to install one and see if it helps.
+
 `sbt ghpagesPushSite`
  - this may take a minute or two
  - this pushes to `https://clulab.github.io/eidos/latest/api/org/clulab/wm/eidos/index.html`
