@@ -34,7 +34,7 @@ Welcome to the Eidos wiki!  Below is a roadmap to Eidos documentation with brief
 
   [Grounders](./grounders) tells about the different grounders that are available.
    
-  [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system and also explains how to generate it.
+  [Scaladoc](./Scaladoc) includes a link to the automatically generated Scala/Java documentation for the system.
 
 * Behind the scenes
 
