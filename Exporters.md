@@ -7,7 +7,7 @@ One key element of any good information extraction pipeline is the ability to ex
 By far my favorite two apps for general purpose needs are [`ExtractAndExport`](https://github.com/clulab/eidos/blob/wiki1/src/main/scala/org/clulab/wm/eidos/apps/extract/ExtractAndExport.scala) and [`ReconstituteAndExport`](https://github.com/clulab/eidos/blob/wiki1/src/main/scala/org/clulab/wm/eidos/apps/reconstitute/ReconstituteAndExport.scala).  The former is used when you want to go from text to mentions, the latter when you already have mentions (as [jsonld](https://github.com/clulab/eidos/wiki/JSON-LD)) and need to re-process and re-export them (in the same or different format).
 For each of these, you can specify one or more export formats and they will magically appear.  See format descriptions below.
 
-Other apps are plentiful and useful.  Keith has done a fantastic job adding [READMEs](https://github.com/clulab/eidos/tree/master/src/main/scala/org/clulab/wm/eidos/apps) that briefly explain the purpose of each.  Peruse and enjoy!
+Other apps are plentiful and useful.  Keith has done a fantastic job adding [READMEs](https://github.com/clulab/eidos/tree/wiki1/src/main/scala/org/clulab/wm/eidos/apps) that briefly explain the purpose of each.  Peruse and enjoy!
 
 ## Exporter / formats
 
