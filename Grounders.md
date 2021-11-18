@@ -33,6 +33,74 @@ The case class that stores this representation is a [`PredicateTuple`](https://g
 
 In order to generate these compositional groundings, we rely heavily on the Semantic Role Labeling (SRL) provided through the [CluLab processors  library](https://github.com/clulab/processors).  The approach works as follows:
 
+```
+if no predicatesAndArguments:
+    // First try grounding to Property branch
+    groundToBranches(text, Property)
+    // If we use up everything, just return a Property grounding
+    if (nothing left):
+        return groundings
+        stop
+    // Otherwise, continue trying to ground to Concept and Process branches w/ remaining text
+    else:
+        groundToBranches(remainingText, Seq(Concept, Process))
+        return groundings
+        stop
+
+if predicatesAndArguments:
+    // Try to ground the entire mention text before separating into preds/args individually
+    // Match the mention text against the node names in the ontology
+    // For example, mention try go ground "climate change" as a whole before splitting into "climate" and "change"
+    // This will match the existing ontology node "climate_change", which is not the top grounding for either pred/arg separately
+    // If the entire mention text matches multiple nodes, keep the match that uses most material from the mention
+    exactMatchGrounding = getExactMatches(text)
+    // If we use up everything, just return the exact match grounding
+    if (nothing left):
+        return exactMatchGrounding
+        stop
+    // Otherwise, continue trying to ground the remaining text
+    else:
+        allGroundings = [exactMatchGrounding]
+        for (item <- remainingText):
+            isArgument = true if (incoming SRL edges AND no outgoing SRL edges)
+            isPredicate = true if (no incoming SRL edges OR there are outgoing SRL edges)
+            // try to ground to Property branch first
+            groundToBranches(item, Property)
+            if properties nonEmpty:
+                allGroundings.append(grounding)
+                continue to next item
+            // if it's not a Property, move on
+            else:
+                // If it's an argument, ground to Concept
+                if isArgument:
+                    groundToBranches(item, Concept)
+                    allGroundings.append(grounding)
+                // If it's a predicate, ground to Process
+                elif isPredicate:
+                    groundToBranches(item, Process)
+                    allGroundings.append(grounding)
+        return allGroundings
+
+
+def groundToBranches(mentionText, branches):
+    // get exact matches based on node name
+    val exactMatchGroundings = getExactMatches
+    // get pattern matches based on regex patterns
+    val patternMatchGroundings = getPatternMatches
+    // proceed to w2v
+    // get min edit distance for each node
+    getExampleScores
+    // get w2v similarity score for each node
+    getEmbeddingScores
+    // use function to get the combination score of edit distance and cosine similarity for each node
+    val w2vGroundings = comboScore(getExampleScores, getEmbeddingScores)
+    // return all matched groundings; will be filtered and sorted later
+    return exactMatchGroundings ++ patternMatchGroundings ++ w2vGroundings
+```
+
+
+### Everything below is an older implementation of the compositional grounding algorithm, kept for historical reasons
+
 1. Given a mention (which corresponds to a span from the sentence), the [_valid predicates_](https://github.com/clulab/eidos/blob/wiki1/src/main/scala/org/clulab/wm/eidos/groundings/grounders/SRLCompositionalGrounder.scala#L409-L425) are found.  These are the tokens (a) identified by the SRL as predicates and (b) occur within the span of the mention.
 1. If no valid predicates are found, we consider the mention span to be essentially a theme, though we check for any properties which may be there and attach them if found.  This results in a 4-tuple that has either only one slot filled (the theme) or two (when the theme has a property).
 1. However, if there are predicates, we consider each of them in order of shortest graph distance to the syntactic root of the sentence. For each we:
